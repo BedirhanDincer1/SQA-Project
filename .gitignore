@@ -1,0 +1,8 @@
+banka
+*.exe
+*.o
+__pycache__/
+/accounts.csv
+/transactions.csv
+*.tmp
+*.bak
