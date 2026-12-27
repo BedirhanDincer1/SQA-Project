@@ -1,20 +1,21 @@
-# Kanban görev panosu
+# Kanban görev durumu
 
-27.12.2026 tarihli durum. Bu pano Git geçmişinden ve temiz kopyadaki testlerden **geriye dönük olarak oluşturulmuştur**; geliştirme sırasında canlı Scrum/Kanban kullanımını tek başına kanıtlamaz. Mevcut gerçek panonuz varsa onu ve ekran görüntüsünü ekleyin. Aşağıdaki görevleri ekip teyit ederek güncelleyebilir.
+27.12.2026 tarihli geriye dönük görev panosu. Git geçmişi (f5c2e85), test çıktıları ve ekip beyanından hazırlanmıştır. Geliştirme sırasında ayrı bir canlı Kanban panosu kullanıldığı iddia edilmemektedir.
 
-Tamamlanma kuralı: kod + test + belge + ekip üyesi incelemesi. İnceleme kanıtı olmayan işler Done olarak işaretlenmemiştir.
-
-| Yapılacak / teyit bekliyor | Üzerinde çalışılacak | İnceleme bekliyor | Tamamlandı (kanıtlı) |
+| Görev | Sorumlu | Commit / kanıt | Teknik durum |
 |---|---|---|---|
-| Gerçek pair programming kayıtları (üç üye) | Ekip bilgilerini/kayıtları doğrulama (üç üye) | Ortak tanımlar, doğrulama: Bedirhan (00a9f64, 0894b77) | Temiz kopyada otomasyon çalıştırıldı: 252/252 |
-| Üç üyenin kod incelemesi | Final raporu son kontrolü (üç üye) | CSV ve hata testleri: Bedirhan (f7771e1, 670d800) | Kural kapsamı: 96/96 |
-| Ekip üyelerinin son onayı | Pano durumlarını gerçek review kanıtıyla güncelleme | Oturum, hesap: Yusuf (53f454a, 492b3dd) | Kapsama ölçümü: 602/602 satır, 407/407 dal |
-| İlk test planının zamanına ilişkin varsa gerçek kanıt |  | Para işlemleri ve konsol: Kerem (42e7e2f, 8a2bfe3) | Regresyon senaryosu tekrarlandı |
-| Teslim paketini üç üyenin son onayı |  | Sistem senaryoları/RTM: Yusuf (fc47b06) | Dört hata için yeniden üretim kanıtı |
-|  |  | White-box ve data flow: üç üye (47d07a9, 9c65f39, 06c9c0f) | Git geçmişi dışa aktarıldı |
-|  |  | Mutasyon ve regresyon: Yusuf, Kerem, ekip (96d764b, 0cb4728, 7e2ed35, b7eea32, ae2c178) |  |
-|  |  | README ve örnek veriler: Kerem (efb1217, a910a05) |  |
+| Ortak tanımlar ve girdi doğrulama | Bedirhan | 00a9f64, 0894b77 | Uygulandı, otomatik testler başarılı |
+| CSV, yedekleme ve kontrollü hata testleri | Bedirhan | f7771e1, 670d800 | Uygulandı, otomatik testler başarılı |
+| Kapsama, iz ve hata kanıtı; tutar_coz analizi | Bedirhan | c2752f0, 47d07a9 | Analiz ve test kanıtları mevcut |
+| Oturum, yetki, limit ve hesap yönetimi | Yusuf | 53f454a, 492b3dd | Uygulandı, otomatik testler başarılı |
+| Sistem senaryoları, RTM, mutasyon ve koşul analizi | Yusuf | fc47b06, 96d764b, 9c65f39, ae2c178 | 96/96 kural; 9/9 mutant |
+| Para işlemleri, konsol ve otomasyon | Kerem | 42e7e2f, 8a2bfe3, c8a023b | Uygulandı, otomatik testler başarılı |
+| Regresyon, transfer_yap analizi ve test planı | Kerem | 0cb4728, 06c9c0f | Regresyon ve analiz kanıtları mevcut |
+| README ve örnek veriler | Kerem | efb1217, a910a05 | Dosyalar mevcut |
+| Final rapor, belgeler ve teslim kanıtları | Bedirhan / ekip | 6e9ec95, f5c2e85 | Dosyalar mevcut |
+| Yüz yüze ortak çalışma ve karşılıklı kod kontrolü | Üç üye | ekip_kayitlari.md | Ekip tarafından bildirildi; ayrıntılı oturum günlüğü yok |
+| Windows otomasyon doğrulaması | Ekip | sonuclar/windows_test_paylasilan_cikti.txt | Paylaşılan çıktı: 252/252 başarılı |
 
-## Pano güncelleme biçimi
+## Durum özeti
 
-Her görev için gerçek sahip, tarih, test ID'si, review yapan kişi, ilgili commit ve belge bağlantısı girilir. Uygulama, review, test ve belgelendirme tamamlanmadan görev Done olarak işaretlenmez.
+Teknik uygulama ve test çalışmaları kanıtlarla belgelenmiştir. Karşılıklı kod kontrolü ekip tarafından bildirilmiş olup resmî, görev bazlı inceleme onayları kaydedilmediğinden her göreve doğrulanmış bağımsız review onayı verilmemektedir. İlk Git kayıtlı test planı 27 Aralık tarihindedir.

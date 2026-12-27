@@ -1,0 +1,8 @@
+Windows PowerShell otomatik test sonucu
+27.12.2026
+Kaynak: Ekip üyesinin paylaştığı PowerShell çıktısı (kullanıcı dizin yolu çıkarılmıştır). Bu dosya doğrudan test betiği tarafından üretilmemiştir. Windows üzerinde ayrıca kapsama/mutasyon ölçümü yapıldığı iddia edilmemektedir.
+
+> python testler/calistir.py
+Toplam: 252  Gecen: 252  Kalan: 0
+Kural kapsami: 96/96  Testi olmayan: yok
+Cikti kapsami: 53/54

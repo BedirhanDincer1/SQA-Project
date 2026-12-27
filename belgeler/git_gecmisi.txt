@@ -1,92 +1,266 @@
+Git anlık görüntüsü: f5c2e8533ad9b60fe392b05b535bc019da0888ae
+Son belge düzenlemesi öncesi: 24 commit (Bedirhan 8, kodaz31/Yusuf 9, Kerem Karaca 7).
+
+f5c2e85 | 2026-12-27T16:12:59+03:00 | Bedirhan | Add final report, team documentation and test evidence
+
+M	README.md
+A	belgeler/FINAL_REPORT.docx
+A	belgeler/ekip_kayitlari.md
+A	belgeler/git_gecmisi.txt
+A	belgeler/gorev_panosu.md
+A	belgeler/kabul_testleri.md
+A	belgeler/kod_inceleme_onerileri.md
+A	belgeler/teslim_kontrolu.md
+A	sonuclar/hata_kaniti.txt
+A	sonuclar/hata_kaniti_konsol.txt
+A	sonuclar/iz.txt
+A	sonuclar/iz_konsol.txt
+A	sonuclar/kapsama_konsol.txt
+A	sonuclar/mutasyon.txt
+A	sonuclar/mutasyon_konsol.txt
+A	sonuclar/otomasyon_konsol.txt
+A	sonuclar/regresyon.txt
+A	sonuclar/regresyon_konsol.txt
+6e9ec95 | 2026-12-27T16:09:48+03:00 | Bedirhan | Add final report, team records and test results
+
+A	sonuclar/cikti_kapsami.csv
+A	sonuclar/izlenebilirlik.csv
+A	sonuclar/kapsama.txt
+A	sonuclar/oturumlar/TC-A01/accounts.csv
+A	sonuclar/oturumlar/TC-A01/girdi.txt
+A	sonuclar/oturumlar/TC-A01/konsol.txt
+A	sonuclar/oturumlar/TC-A01/transactions.csv
+A	sonuclar/oturumlar/TC-A02/accounts.csv
+A	sonuclar/oturumlar/TC-A02/girdi.txt
+A	sonuclar/oturumlar/TC-A02/konsol.txt
+A	sonuclar/oturumlar/TC-A02/transactions.csv
+A	sonuclar/oturumlar/TC-A03/accounts.csv
+A	sonuclar/oturumlar/TC-A03/girdi.txt
+A	sonuclar/oturumlar/TC-A03/konsol.txt
+A	sonuclar/oturumlar/TC-A03/transactions.csv
+A	sonuclar/oturumlar/TC-A04/accounts.csv
+A	sonuclar/oturumlar/TC-A04/girdi.txt
+A	sonuclar/oturumlar/TC-A04/konsol.txt
+A	sonuclar/oturumlar/TC-A04/transactions.csv
+A	sonuclar/oturumlar/TC-A05/accounts.csv
+A	sonuclar/oturumlar/TC-A05/girdi.txt
+A	sonuclar/oturumlar/TC-A05/konsol.txt
+A	sonuclar/oturumlar/TC-A05/transactions.csv
+A	sonuclar/oturumlar/TC-A06/accounts.csv
+A	sonuclar/oturumlar/TC-A06/girdi.txt
+A	sonuclar/oturumlar/TC-A06/konsol.txt
+A	sonuclar/oturumlar/TC-A06/transactions.csv
+A	sonuclar/oturumlar/TC-C01/accounts.csv
+A	sonuclar/oturumlar/TC-C01/girdi.txt
+A	sonuclar/oturumlar/TC-C01/konsol.txt
+A	sonuclar/oturumlar/TC-C01/transactions.csv
+A	sonuclar/oturumlar/TC-C02/accounts.csv
+A	sonuclar/oturumlar/TC-C02/girdi.txt
+A	sonuclar/oturumlar/TC-C02/konsol.txt
+A	sonuclar/oturumlar/TC-C02/transactions.csv
+A	sonuclar/oturumlar/TC-C03/accounts.csv
+A	sonuclar/oturumlar/TC-C03/girdi.txt
+A	sonuclar/oturumlar/TC-C03/konsol.txt
+A	sonuclar/oturumlar/TC-C03/transactions.csv
+A	sonuclar/oturumlar/TC-C04/accounts.csv
+A	sonuclar/oturumlar/TC-C04/girdi.txt
+A	sonuclar/oturumlar/TC-C04/konsol.txt
+A	sonuclar/oturumlar/TC-C04/transactions.csv
+A	sonuclar/oturumlar/TC-G01/accounts.csv
+A	sonuclar/oturumlar/TC-G01/girdi.txt
+A	sonuclar/oturumlar/TC-G01/konsol.txt
+A	sonuclar/oturumlar/TC-G01/transactions.csv
+A	sonuclar/oturumlar/TC-G02/accounts.csv
+A	sonuclar/oturumlar/TC-G02/girdi.txt
+A	sonuclar/oturumlar/TC-G02/konsol.txt
+A	sonuclar/oturumlar/TC-G02/transactions.csv
+A	sonuclar/oturumlar/TC-G03/accounts.csv
+A	sonuclar/oturumlar/TC-G03/girdi.txt
+A	sonuclar/oturumlar/TC-G03/konsol.txt
+A	sonuclar/oturumlar/TC-G03/transactions.csv
+A	sonuclar/oturumlar/TC-L01/accounts.csv
+A	sonuclar/oturumlar/TC-L01/girdi.txt
+A	sonuclar/oturumlar/TC-L01/konsol.txt
+A	sonuclar/oturumlar/TC-L01/transactions.csv
+A	sonuclar/oturumlar/TC-L02/accounts.csv
+A	sonuclar/oturumlar/TC-L02/girdi.txt
+A	sonuclar/oturumlar/TC-L02/konsol.txt
+A	sonuclar/oturumlar/TC-L02/transactions.csv
+A	sonuclar/oturumlar/TC-L03/accounts.csv
+A	sonuclar/oturumlar/TC-L03/girdi.txt
+A	sonuclar/oturumlar/TC-L03/konsol.txt
+A	sonuclar/oturumlar/TC-L03/transactions.csv
+A	sonuclar/oturumlar/TC-L04/accounts.csv
+A	sonuclar/oturumlar/TC-L04/girdi.txt
+A	sonuclar/oturumlar/TC-L04/konsol.txt
+A	sonuclar/oturumlar/TC-L04/transactions.csv
+A	sonuclar/oturumlar/TC-L05/accounts.csv
+A	sonuclar/oturumlar/TC-L05/girdi.txt
+A	sonuclar/oturumlar/TC-L05/konsol.txt
+A	sonuclar/oturumlar/TC-L05/transactions.csv
+A	sonuclar/oturumlar/TC-P01/accounts.csv
+A	sonuclar/oturumlar/TC-P01/girdi.txt
+A	sonuclar/oturumlar/TC-P01/konsol.txt
+A	sonuclar/oturumlar/TC-P01/transactions.csv
+A	sonuclar/oturumlar/TC-P02/accounts.csv
+A	sonuclar/oturumlar/TC-P02/girdi.txt
+A	sonuclar/oturumlar/TC-P02/konsol.txt
+A	sonuclar/oturumlar/TC-P02/transactions.csv
+A	sonuclar/oturumlar/TC-S01/accounts.csv
+A	sonuclar/oturumlar/TC-S01/girdi.txt
+A	sonuclar/oturumlar/TC-S01/konsol.txt
+A	sonuclar/oturumlar/TC-S01/transactions.csv
+A	sonuclar/oturumlar/TC-T01/accounts.csv
+A	sonuclar/oturumlar/TC-T01/girdi.txt
+A	sonuclar/oturumlar/TC-T01/konsol.txt
+A	sonuclar/oturumlar/TC-T01/transactions.csv
+A	sonuclar/oturumlar/TC-T02/accounts.csv
+A	sonuclar/oturumlar/TC-T02/girdi.txt
+A	sonuclar/oturumlar/TC-T02/konsol.txt
+A	sonuclar/oturumlar/TC-T02/transactions.csv
+A	sonuclar/oturumlar/TC-T03/accounts.csv
+A	sonuclar/oturumlar/TC-T03/girdi.txt
+A	sonuclar/oturumlar/TC-T03/konsol.txt
+A	sonuclar/oturumlar/TC-T03/transactions.csv
+A	sonuclar/oturumlar/TC-W02/accounts.csv
+A	sonuclar/oturumlar/TC-W02/girdi.txt
+A	sonuclar/oturumlar/TC-W02/konsol.txt
+A	sonuclar/oturumlar/TC-W02/transactions.csv
+A	sonuclar/oturumlar/TC-W03/accounts.csv
+A	sonuclar/oturumlar/TC-W03/girdi.txt
+A	sonuclar/oturumlar/TC-W03/konsol.txt
+A	sonuclar/oturumlar/TC-W03/transactions.csv
+A	sonuclar/oturumlar/TC-X01/accounts.csv
+A	sonuclar/oturumlar/TC-X01/girdi.txt
+A	sonuclar/oturumlar/TC-X01/konsol.txt
+A	sonuclar/oturumlar/TC-X01/transactions.csv
+A	sonuclar/oturumlar/TC-X02/accounts.csv
+A	sonuclar/oturumlar/TC-X02/girdi.txt
+A	sonuclar/oturumlar/TC-X02/konsol.txt
+A	sonuclar/oturumlar/TC-X02/transactions.csv
+A	sonuclar/oturumlar/TC-X03/accounts.csv
+A	sonuclar/oturumlar/TC-X03/girdi.txt
+A	sonuclar/oturumlar/TC-X03/konsol.txt
+A	sonuclar/oturumlar/TC-X03/transactions.csv
+A	sonuclar/oturumlar/TC-X04/accounts.csv
+A	sonuclar/oturumlar/TC-X04/girdi.txt
+A	sonuclar/oturumlar/TC-X04/konsol.txt
+A	sonuclar/oturumlar/TC-X04/transactions.csv
+A	sonuclar/oturumlar/TC-X05/accounts.csv
+A	sonuclar/oturumlar/TC-X05/girdi.txt
+A	sonuclar/oturumlar/TC-X05/konsol.txt
+A	sonuclar/oturumlar/TC-X05/transactions.csv
+A	sonuclar/oturumlar/TC-X06/accounts.csv
+A	sonuclar/oturumlar/TC-X06/girdi.txt
+A	sonuclar/oturumlar/TC-X06/konsol.txt
+A	sonuclar/oturumlar/TC-X06/transactions.csv
+A	sonuclar/oturumlar/TC-X07/accounts.csv
+A	sonuclar/oturumlar/TC-X07/girdi.txt
+A	sonuclar/oturumlar/TC-X07/konsol.txt
+A	sonuclar/oturumlar/TC-X07/transactions.csv
+A	sonuclar/oturumlar/TC-X08/accounts.csv
+A	sonuclar/oturumlar/TC-X08/girdi.txt
+A	sonuclar/oturumlar/TC-X08/konsol.txt
+A	sonuclar/oturumlar/TC-X08/transactions.csv
+A	sonuclar/oturumlar/TC-X09/accounts.csv
+A	sonuclar/oturumlar/TC-X09/girdi.txt
+A	sonuclar/oturumlar/TC-X09/konsol.txt
+A	sonuclar/oturumlar/TC-X09/transactions.csv
+A	sonuclar/oturumlar/TC-Y01/accounts.csv
+A	sonuclar/oturumlar/TC-Y01/girdi.txt
+A	sonuclar/oturumlar/TC-Y01/konsol.txt
+A	sonuclar/oturumlar/TC-Y01/transactions.csv
+A	sonuclar/test_sonuclari.csv
 ae2c178 | 2026-12-27T16:04:36+03:00 | kodaz31 | M10 esdeger mutanti cikarildi, 9 mutant kaldi
+
 M	README.md
 M	testler/mutasyon.py
-
 b7eea32 | 2026-12-27T15:58:51+03:00 | kodaz31 | M10 mutantinin yazari eklendi
-M	testler/mutasyon.py
 
+M	testler/mutasyon.py
 7e2ed35 | 2026-12-27T15:41:17+03:00 | kodaz31 | M01-M03 ve M07-M09 mutantlarinin yazarlari eklendi
-M	testler/mutasyon.py
 
+M	testler/mutasyon.py
 05ca6e4 | 2026-12-27T15:32:47+03:00 | kodaz31 | M04, M05 ve M06 mutantlarinin yazari eklendi
-M	testler/mutasyon.py
 
+M	testler/mutasyon.py
 06c9c0f | 2026-12-27T15:24:32+03:00 | Kerem Karaca | transfer_yap analizi ve test plani
+
 A	belgeler/analiz_transfer_yap.md
 A	belgeler/cfg_transfer_yap.png
 A	belgeler/test_plani.md
-
 0cb4728 | 2026-12-27T15:24:32+03:00 | Kerem Karaca | Regresyon testi
-A	testler/regresyon.py
 
+A	testler/regresyon.py
 9c65f39 | 2026-12-27T15:07:58+03:00 | kodaz31 | komut_izni_kontrol analizi, kapsama ve cikti belgesi
+
 A	belgeler/analiz_komut_izni.md
 A	belgeler/kapsama_ve_cikti.md
-
 96d764b | 2026-12-27T15:07:58+03:00 | kodaz31 | Mutasyon testi betigi
+
 A	testler/mutasyon.py
-
 c8a023b | 2026-12-27T15:04:16+03:00 | Kerem Karaca | TC-R02: Windows'ta girdiyi erken bitiren 0x1A bayti degistirildi
-M	testler/rastgele.py
 
+M	testler/rastgele.py
 47d07a9 | 2026-12-27T14:59:04+03:00 | Bedirhan | tutar_coz analizi ve hata kayitlari
+
 A	belgeler/analiz_tutar_coz.md
 A	belgeler/cfg_tutar_coz.png
 A	belgeler/hata_kayitlari.md
-
 c2752f0 | 2026-12-27T14:59:03+03:00 | Bedirhan | Kapsama, blok izi ve hata kaniti araclari
+
 A	testler/degistir.py
 A	testler/hata_kaniti.py
 A	testler/iz.py
 A	testler/kapsama.py
-
 8a2bfe3 | 2026-12-27T14:22:18+03:00 | Kerem Karaca | Konsol arayuzu ve test calistirma betikleri
+
 A	src/main.c
 A	testler/calistir.py
 A	testler/cikti.py
 A	testler/rastgele.py
-
 42e7e2f | 2026-12-27T14:22:18+03:00 | Kerem Karaca | Para islemleri modulu ve testleri
+
 A	src/islem.c
 A	src/islem.h
 A	testler/test_islem.c
-
 fc47b06 | 2026-12-27T14:17:37+03:00 | kodaz31 | Sistem senaryolari ve kural tablosu
+
 A	testler/kurallar.py
 A	testler/senaryolar.py
-
 492b3dd | 2026-12-27T14:17:37+03:00 | kodaz31 | Hesap yonetimi modulu ve testleri
+
 A	src/hesap.c
 A	src/hesap.h
 A	testler/test_hesap.c
-
 670d800 | 2026-12-26T13:51:20+03:00 | Bedirhan | Bellek ve disk hatasi testleri
-A	testler/test_hata.c
 
+A	testler/test_hata.c
 f7771e1 | 2026-12-26T13:51:20+03:00 | Bedirhan | CSV okuma, yazma ve yedekleme
+
 A	src/dosya.c
 A	src/dosya.h
 A	testler/test_dosya.c
-
 efb1217 | 2026-12-25T23:25:48+03:00 | Kerem Karaca | README
-A	README.md
 
+A	README.md
 a910a05 | 2026-12-25T23:25:48+03:00 | Kerem Karaca | Ornek hesaplar ve ornek oturum
+
 A	ornek/accounts.csv
 A	ornek/beklenen_konsol.txt
 A	ornek/ornek_oturum.txt
-
 53f454a | 2026-12-25T23:06:26+03:00 | kodaz31 | Oturum, yetki ve limit modulu ile testleri
+
 A	src/oturum.c
 A	src/oturum.h
 A	testler/test_oturum.c
-
 0894b77 | 2026-12-25T18:57:53+03:00 | Bedirhan | Girdi dogrulama modulu ve testleri
+
 A	src/dogrulama.c
 A	src/dogrulama.h
 A	testler/test_araci.h
 A	testler/test_dogrulama.c
-
 00a9f64 | 2026-12-25T18:57:53+03:00 | Bedirhan | Ortak tanimlar ve veri yapilari
+
 A	.gitignore
 A	src/ortak.h
