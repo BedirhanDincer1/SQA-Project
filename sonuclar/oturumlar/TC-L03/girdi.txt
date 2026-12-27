@@ -1,0 +1,8 @@
+login
+standard
+Ahmet
+login
+withdrawal
+00001
+10
+logout

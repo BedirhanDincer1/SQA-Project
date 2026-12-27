@@ -1,0 +1,4 @@
+Komut> Oturum turu (standard/admin): Hesap sahibi: OK: standard oturumu acildi.
+Komut> Hesap no: Tutar (TL): OK: withdrawal tamamlandi. Hesap 00001 bakiye 1489.95 TL
+Komut> 
+HATA [EKSIK_OTURUM]: Girdi logout oncesi bitti, degisiklikler kaydedilmedi.

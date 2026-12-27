@@ -1,0 +1,2 @@
+Komut> Oturum turu (standard/admin): OK: admin oturumu acildi.
+Komut> OK: logout tamamlandi. Dosyalar kaydedildi.

@@ -1,0 +1,97 @@
+kural,aciklama,test_idleri,gecen,kalan
+FR-01.1,Aktif hesabı olan standart kullanıcı girer,TC-O01 TC-O02 TC-O03 TC-S01,4,0
+FR-01.2,Admin parolasız girer,TC-O17 TC-A01,2,0
+FR-01.3,Login öncesi logout dahil her komut reddedilir,TC-O10 TC-O11 TC-L01,3,0
+FR-01.4,"Başarısız girişte oturum kapalı kalır, yeniden denenebilir",TC-O04 TC-O05 TC-L02,3,0
+FR-01.5,"İkinci login reddedilir, açık oturum sürer",TC-O13 TC-L03,2,0
+FR-01.6,Standart kullanıcı sadece kendi aktif hesaplarını kullanır,TC-I07 TC-I50 TC-L05,3,0
+FR-01.7,Aynı isimli hesaplar tek müşteri sayılır,TC-W03,1,0
+FR-01.8,Transfer başka bir müşterinin aktif hesabına yapılabilir,TC-I10 TC-S01,2,0
+FR-01.9,Admin başlatan hesabın sahibini doğru girmelidir,TC-A01 TC-A02,2,0
+FR-02.1,Çekimde tutar ve ücret düşer,TC-I01 TC-I02 TC-S01 TC-W02,4,0
+FR-02.2,Geçersiz çekim reddedilir,TC-I03 TC-I06 TC-I08 TC-G01,4,0
+FR-03.1,"Kaynaktan tutar ve ücret düşer, hedefe tam tutar geçer",TC-I10 TC-I11 TC-I12 TC-S01,4,0
+FR-03.2,Kaynak ve hedef farklı olmalıdır,TC-I14 TC-T02,2,0
+FR-03.3,Hedef var olan aktif bir hesap olmalıdır,TC-I15 TC-I16 TC-T02,3,0
+FR-04.1,Faturada tutar ve ücret düşer,TC-I30 TC-I33 TC-S01,3,0
+FR-04.2,"EC, CQ ve FI kabul edilir",TC-D50 TC-D51 TC-D52 TC-P01,4,0
+FR-04.3,Başka kurum kodu reddedilir,TC-D53 TC-D54 TC-P02,3,0
+FR-05.1,"Tutar eklenir, ücret aynı hesaptan düşer",TC-I21 TC-I23 TC-Y01,3,0
+FR-05.2,Geçersiz yatırma reddedilir,TC-I20 TC-I22 TC-I24 TC-G01,4,0
+FR-06.1,Yeni hesap aktif ve SP planında açılır,TC-H01 TC-H03 TC-A03,3,0
+FR-06.2,Hesap numarası benzersiz olmalıdır,TC-H04 TC-H08 TC-A03,3,0
+FR-06.3,Yeni hesap aynı oturumda kullanılamaz,TC-H07 TC-I53 TC-A03,3,0
+FR-06.4,Yeni hesap sonraki oturumda kullanılabilir,TC-H35,1,0
+FR-06.5,create standart oturumda yasaktır,TC-O15 TC-L04,2,0
+FR-07.1,Aktif hesap bakiyesine bakılmadan silinir,TC-H10 TC-H11,2,0
+FR-07.2,Pasif hesap silinir,TC-H13 TC-A04,2,0
+FR-07.3,Silinen numara aynı oturumda tekrar kullanılamaz,TC-H12 TC-A04,2,0
+FR-07.4,Hesap var olmalı ve sahibi eşleşmelidir,TC-H14 TC-H15,2,0
+FR-07.5,delete standart oturumda yasaktır,TC-L04,1,0
+FR-08.1,Aktif hesap pasif yapılır,TC-H20 TC-H21 TC-A04,3,0
+FR-08.2,Zaten pasif hesap reddedilir,TC-H23,1,0
+FR-08.3,disable için sahip eşleşmelidir,TC-H36,1,0
+FR-08.4,disable standart oturumda yasaktır,TC-L04,1,0
+FR-09.1,SP planı NP olur,TC-H24 TC-H25 TC-A05,3,0
+FR-09.2,Tekrar değişiklik reddedilir,TC-H27 TC-A05,2,0
+FR-09.3,Pasif hesabın planı değişmez,TC-H28 TC-A05,2,0
+FR-09.4,changeplan için sahip eşleşmelidir,TC-H37,1,0
+FR-09.5,changeplan standart oturumda yasaktır,TC-O16 TC-L04,2,0
+FR-10.1,logout iki dosyayı kaydeder ve programı bitirir,TC-F65 TC-F66 TC-F67 TC-S01 TC-X04,5,0
+FR-10.2,logout limit sayaçlarını sıfırlar,TC-O28,1,0
+FR-10.3,"Girdi logout öncesi biterse bildirilir, dosyalar değişmez",TC-X01 TC-X02 TC-X03 TC-X05 TC-X06 TC-X07 TC-X08,7,0
+FR-10.4,Kayıt başarısızsa bildirilir ve eski dosyalar korunur,TC-F44 TC-F45 TC-F50 TC-F51 TC-F52 TC-F53 TC-F54 TC-F55 TC-F56 TC-F57 TC-F58 TC-F59 TC-F61 TC-F62 TC-F63 TC-F64 TC-X09,17,0
+GR-01.1,Hesap numarası tam beş rakamdır,TC-D04 TC-D05 TC-D06 TC-D07 TC-D08 TC-D09,6,0
+GR-01.2,"00000 geçersizdir, 00001 ve 99999 geçerlidir",TC-D01 TC-D02 TC-D03 TC-D04,4,0
+GR-01.3,Baştaki sıfırlar korunur,TC-F40 TC-S01,2,0
+GR-01.4,İsim 1-20 karakterdir,TC-D10 TC-D11 TC-D27 TC-D12 TC-D13 TC-D14 TC-D21,7,0
+GR-01.5,"İç boşluk serbest, sadece boşluk geçersizdir",TC-D15 TC-D16,2,0
+GR-01.6,"Virgül, çift tırnak ve satır sonu yasaktır",TC-D17 TC-D18 TC-D19 TC-D20 TC-A02,5,0
+GR-01.7,İsimler büyük-küçük harf dahil birebir karşılaştırılır,TC-O06,1,0
+GR-02.1,"Tam sayı, bir ve iki ondalık hane kabul edilir",TC-D30 TC-D31 TC-D32 TC-D45,4,0
+GR-02.2,Bozuk tutar reddedilir,TC-D33 TC-D34 TC-D35 TC-D36 TC-D37 TC-D38 TC-D39 TC-D43 TC-G01,9,0
+GR-02.3,Tutar tam sayı kuruş olarak saklanır,TC-D31 TC-D32 TC-F02,3,0
+GR-02.4,Para işlemlerinde tutar pozitif olmalıdır,TC-D41 TC-I06 TC-I19 TC-I24 TC-G01,5,0
+GR-02.5,Başlangıç bakiyesi sıfır olabilir,TC-H01 TC-A03,2,0
+GR-03.1,Sadece aktif hesaplar para gönderir ve alır,TC-I15 TC-L05 TC-T02,3,0
+GR-03.2,Yatırılan para aynı oturumda kullanılır,TC-Y01,1,0
+GR-03.3,Gelen transfer aynı oturumda kullanılır,TC-T03,1,0
+GR-03.4,Bakiye 0.00 altına inemez,TC-I01 TC-I02 TC-I03 TC-I26 TC-I09 TC-I20 TC-I21 TC-I52,8,0
+GR-03.5,Bakiye 99999.99 üstüne çıkamaz,TC-I17 TC-I18 TC-I22 TC-I23 TC-I25,5,0
+GR-03.6,Başlangıç bakiyesi de aynı aralıktadır,TC-H05 TC-H06 TC-A06,3,0
+GR-04.1,Çekim limiti 500.00 dahil,TC-O20 TC-O21 TC-O22 TC-S01 TC-W02,5,0
+GR-04.2,Limit müşterinin bütün hesaplarında ortaktır,TC-W03,1,0
+GR-04.3,Transfer limiti 1000.00 dahil,TC-O23 TC-O24 TC-I51 TC-T01,4,0
+GR-04.4,Fatura limiti her kurum için ayrı 2000.00,TC-O25 TC-O26 TC-O32 TC-I31 TC-I32 TC-P01,6,0
+GR-04.5,Para yatırmada oturum limiti yoktur,TC-O27 TC-O31,2,0
+GR-04.6,Ücretler limite sayılmaz,TC-W03 TC-T01,2,0
+GR-04.7,Admin limitlerden muaftır,TC-O29 TC-A01,2,0
+GR-05.1,SP ücreti 0.05,TC-I02 TC-I33 TC-S01,3,0
+GR-05.2,NP ücreti 0.10,TC-I34 TC-W03 TC-A05,3,0
+GR-05.3,Admin işlemlerinde de ücret alınır,TC-A01,1,0
+GR-05.4,Yönetim komutları ücretsizdir,TC-A03 TC-A05,2,0
+GR-05.5,Komut anındaki plan geçerlidir,TC-A05,1,0
+GR-05.6,Bakiye ücretten sonra kontrol edilir,TC-I01 TC-I03 TC-I20 TC-I22 TC-I52,5,0
+GR-06.1,"Hata açıklanır, sonraki komuta geçilir",TC-G01 TC-T02,2,0
+GR-06.2,Ret sonrası bakiye ve hesap bilgileri değişmez,TC-I04 TC-I54 TC-I63 TC-H39 TC-G01 TC-R01,6,0
+GR-06.3,"Ret sonrası limit, sayaç ve geçmiş değişmez",TC-I05 TC-H29 TC-W02 TC-R01,4,0
+GR-06.4,Beklenmeyen girdi programı çökertmez,TC-G02 TC-F30 TC-F31 TC-D42 TC-R02,5,0
+GR-06.5,Birden çok hatada belgelenen öncelik uygulanır,TC-O12 TC-G03,2,0
+GR-06.6,Bellek yetersizliğinde işlem reddedilir,TC-H30 TC-H31 TC-H32 TC-H33 TC-I60 TC-I61 TC-I62,7,0
+FS-01.1,Geçerli hesap kayıtları okunur,TC-F01 TC-F02 TC-F03 TC-F04 TC-F12 TC-F22,6,0
+FS-01.2,Hesaplar artan numara sırasıyla yazılır,TC-F40 TC-C03,2,0
+FS-01.3,Durum A veya D olarak yazılır,TC-F40 TC-H21 TC-A04,3,0
+FS-01.4,Dosya yoksa program durur,TC-F23 TC-C01,2,0
+FS-01.5,"Bozuk kayıt varsa program durur, dosya değişmez",TC-F05 TC-F06 TC-F07 TC-F08 TC-F09 TC-F10 TC-F11 TC-F13 TC-F14 TC-F15 TC-F16 TC-F20 TC-F21 TC-F25 TC-C02,15,0
+FS-01.6,Dosyalar geçerli UTF-8 olur,TC-D22 TC-D23 TC-D24 TC-D25 TC-D26 TC-D60 TC-D61 TC-D62 TC-D63 TC-D64 TC-D65 TC-D66 TC-D67,13,0
+FS-01.7,"Disk okuma hatası bildirilir, dosya okunmuş sayılmaz",TC-F60,1,0
+FS-02.1,Her başarılı değişiklik sayacı bir artırır,TC-H22 TC-H26 TC-S01 TC-Y01,4,0
+FS-02.2,Yeni hesabın sayacı 1'dir,TC-H02 TC-A03,2,0
+FS-02.3,Transfer iki sayacı da artırır,TC-I13 TC-S01,2,0
+FS-02.4,"Login, logout ve ret sayacı artırmaz",TC-W02 TC-X04,2,0
+FS-02.5,Sayaç sınırları okuma ve yazmada tutarlıdır,TC-F17 TC-F18 TC-F19 TC-F24 TC-H34 TC-H38 TC-I55 TC-I56 TC-I57 TC-C04,10,0
+FS-03.1,Kabul edilen işlemler sırayla yazılır,TC-S01 TC-R01,2,0
+FS-03.2,Önceki geçmişin yerine yazılır,TC-X04 TC-S01,2,0
+FS-03.3,Değişiklik yoksa sadece başlık yazılır,TC-F41 TC-X04,2,0
+FS-03.4,"Login, logout ve ret geçmişe yazılmaz",TC-W02 TC-L01,2,0
+FS-03.5,Her komut doğru alanları doldurur,TC-S01 TC-Y01 TC-A03 TC-A04 TC-A05 TC-F42,6,0

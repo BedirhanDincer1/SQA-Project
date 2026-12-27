@@ -1,0 +1,13 @@
+login
+misafir
+login
+standard
+Zeki
+login
+standard
+
+logout
+login
+standard
+Ahmet
+logout

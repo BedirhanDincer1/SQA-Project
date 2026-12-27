@@ -1,0 +1,23 @@
+login
+admin
+create
+00010
+Can Er
+0
+deposit
+00010
+Can Er
+5
+transfer
+00001
+Ahmet
+00010
+5
+delete
+00010
+Can Er
+create
+00010
+Baska
+0
+logout

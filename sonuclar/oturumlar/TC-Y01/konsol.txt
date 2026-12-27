@@ -1,0 +1,4 @@
+Komut> Oturum turu (standard/admin): Hesap sahibi: OK: standard oturumu acildi.
+Komut> Hesap no: Tutar (TL): OK: deposit tamamlandi. Hesap 00001 bakiye 200.45 TL
+Komut> Hesap no: Tutar (TL): OK: withdrawal tamamlandi. Hesap 00001 bakiye 99.95 TL
+Komut> OK: logout tamamlandi. Dosyalar kaydedildi.

@@ -1,0 +1,2 @@
+Komut> Oturum turu (standard/admin): Hesap sahibi: 
+HATA [EKSIK_OTURUM]: Girdi logout oncesi bitti, degisiklikler kaydedilmedi.

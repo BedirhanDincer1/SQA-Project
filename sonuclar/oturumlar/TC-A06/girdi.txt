@@ -1,0 +1,11 @@
+login
+admin
+create
+99999
+Son
+99999.99
+create
+00020
+Fazla
+100000
+logout

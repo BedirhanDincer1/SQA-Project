@@ -1,0 +1,6 @@
+Komut> Oturum turu (standard/admin): Hesap sahibi: OK: standard oturumu acildi.
+Komut> HATA [YETKI_YOK]: Bu komut sadece admin oturumunda kullanilir.
+Komut> HATA [YETKI_YOK]: Bu komut sadece admin oturumunda kullanilir.
+Komut> HATA [YETKI_YOK]: Bu komut sadece admin oturumunda kullanilir.
+Komut> HATA [YETKI_YOK]: Bu komut sadece admin oturumunda kullanilir.
+Komut> OK: logout tamamlandi. Dosyalar kaydedildi.

@@ -1,0 +1,2 @@
+Komut> Oturum turu (standard/admin): Hesap sahibi: OK: standard oturumu acildi.
+Komut> OK: logout tamamlandi. Dosyalar kaydedildi.

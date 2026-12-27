@@ -1,0 +1,7 @@
+Komut> Oturum turu (standard/admin): OK: admin oturumu acildi.
+Komut> Hesap no: Hesap sahibi: Tutar (TL): OK: create tamamlandi. Hesap 00010 bakiye 0.00 TL
+Komut> Hesap no: Hesap sahibi: Tutar (TL): HATA [YENI_HESAP]: Bu oturumda acilan hesap sonraki oturuma kadar kullanilamaz.
+Komut> Hesap no: Hesap sahibi: Hedef hesap no: Tutar (TL): HATA [YENI_HESAP]: Bu oturumda acilan hesap sonraki oturuma kadar kullanilamaz.
+Komut> Hesap no: Hesap sahibi: HATA [YENI_HESAP]: Bu oturumda acilan hesap sonraki oturuma kadar kullanilamaz.
+Komut> Hesap no: Hesap sahibi: Tutar (TL): HATA [HESAP_VAR]: Bu hesap numarasi zaten kullaniliyor.
+Komut> OK: logout tamamlandi. Dosyalar kaydedildi.

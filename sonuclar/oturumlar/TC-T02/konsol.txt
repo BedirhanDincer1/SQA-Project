@@ -1,0 +1,6 @@
+Komut> Oturum turu (standard/admin): Hesap sahibi: OK: standard oturumu acildi.
+Komut> Hesap no: Hedef hesap no: Tutar (TL): HATA [AYNI_HESAP]: Kaynak ve hedef hesap farkli olmali.
+Komut> Hesap no: Hedef hesap no: Tutar (TL): HATA [HESAP_PASIF]: Hesap pasif durumda.
+Komut> Hesap no: Hedef hesap no: Tutar (TL): HATA [HESAP_YOK]: Hesap bulunamadi.
+Komut> Hesap no: Hedef hesap no: Tutar (TL): HATA [GECERSIZ_HESAP_NO]: Hesap numarasi 00001-99999 arasinda 5 rakam olmali.
+Komut> OK: logout tamamlandi. Dosyalar kaydedildi.

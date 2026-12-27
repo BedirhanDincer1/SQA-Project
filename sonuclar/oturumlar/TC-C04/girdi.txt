@@ -1,0 +1,10 @@
+login
+standard
+Ahmet
+deposit
+00001
+10
+deposit
+00001
+10
+logout

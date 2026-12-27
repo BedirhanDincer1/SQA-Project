@@ -1,0 +1,253 @@
+id,seviye,gereksinim,teknik,amac,onkosul,girdi,beklenen,gercek,sonuc
+TC-D01,Birim,GR-01,BVA,00000 alt sinirin altinda,Yok,"hesap_no(""00000"")",-1,-1,GECTI
+TC-D02,Birim,GR-01,BVA,00001 alt sinir,Yok,"hesap_no(""00001"")",1,1,GECTI
+TC-D03,Birim,GR-01,BVA,00002 alt sinirin ustunde,Yok,"hesap_no(""00002"")",2,2,GECTI
+TC-D04,Birim,GR-01,BVA,99999 ust sinir,Yok,"hesap_no(""99999"")",99999,99999,GECTI
+TC-D05,Birim,GR-01,BVA,6 hane reddedilir,Yok,"hesap_no(""100000"")",-1,-1,GECTI
+TC-D06,Birim,GR-01,BVA,4 hane reddedilir,Yok,"hesap_no(""0001"")",-1,-1,GECTI
+TC-D07,Birim,GR-01,EP,12X45 harf iceriyor,Yok,"hesap_no(""12X45"")",-1,-1,GECTI
+TC-D08,Birim,GR-01,EP,bos metin,Yok,"hesap_no("""")",-1,-1,GECTI
+TC-D09,Birim,GR-01,EP,eksi isareti,Yok,"hesap_no(""-0001"")",-1,-1,GECTI
+TC-D10,Birim,GR-01,BVA,0 karakter,Yok,"sahip_dogrula("""")",7,7,GECTI
+TC-D11,Birim,GR-01,BVA,1 karakter,Yok,"sahip_dogrula(""A"")",0,0,GECTI
+TC-D27,Birim,GR-01,BVA,2 karakter,Yok,"sahip_dogrula(""Al"")",0,0,GECTI
+TC-D12,Birim,GR-01,BVA,19 karakter,Yok,"sahip_dogrula(""ABCDEFGHIJKLMNOPQRS"")",0,0,GECTI
+TC-D13,Birim,GR-01,BVA,20 karakter,Yok,"sahip_dogrula(""ABCDEFGHIJKLMNOPQRST"")",0,0,GECTI
+TC-D14,Birim,GR-01,BVA,21 karakter,Yok,"sahip_dogrula(""ABCDEFGHIJKLMNOPQRSTU"")",7,7,GECTI
+TC-D15,Birim,GR-01,EP,ic bosluk serbest,Yok,"sahip_dogrula(""Ali Veli"")",0,0,GECTI
+TC-D16,Birim,GR-01,EP,sadece bosluk,Yok,"sahip_dogrula(""   "")",7,7,GECTI
+TC-D17,Birim,GR-01,EP,virgul yasak,Yok,"sahip_dogrula(""Ali,Veli"")",7,7,GECTI
+TC-D18,Birim,GR-01,EP,cift tirnak yasak,Yok,"sahip_dogrula(""Ali\""V"")",7,7,GECTI
+TC-D19,Birim,GR-01,EP,satir sonu yasak,Yok,"sahip_dogrula(""Ali\nV"")",7,7,GECTI
+TC-D20,Birim,GR-01,EP,satir basi yasak,Yok,"sahip_dogrula(""Ali\rV"")",7,7,GECTI
+TC-D21,Birim,GR-01,BVA,20 Turkce karakter 40 bayt,Yok,"sahip_dogrula(""\xC3\xBC\xC3\xBC\xC3\xBC\xC3\xBC\xC3\xBC\xC3\xBC\xC3\xBC\xC3\xBC\xC3\xBC\xC3\xBC"" ""\xC3\xBC\xC3\xBC\xC3\xBC\xC3\xBC\xC3\xBC\xC3\xBC\xC3\xBC\xC3\xBC\xC3\xBC\xC3\xBC"")",0,0,GECTI
+TC-D22,Birim,GR-01,EP,3 baytlik UTF-8,Yok,"sahip_dogrula(""\xE2\x82\xBA"")",0,0,GECTI
+TC-D23,Birim,GR-01,EP,4 baytlik UTF-8,Yok,"sahip_dogrula(""\xF0\x9F\x98\x80"")",0,0,GECTI
+TC-D24,Birim,GR-01,Saglamlik,gecersiz UTF-8 ilk bayt,Yok,"sahip_dogrula(""\xFF"")",7,7,GECTI
+TC-D25,Birim,GR-01,Saglamlik,yarim UTF-8 karakter,Yok,"sahip_dogrula(""\xC3"")",7,7,GECTI
+TC-D26,Birim,GR-01,Saglamlik,iki ve uc bayt araligi disi,Yok,"sahip_dogrula(""\x80"")",7,7,GECTI
+TC-D60,Birim,"GR-01,FS-01",Hata testi,asiri uzun 3 bayt red,Yok,"sahip_dogrula(""\xE0\x80\x80"")",7,7,GECTI
+TC-D61,Birim,"GR-01,FS-01",BVA,3 bayt alt sinir kabul,Yok,"sahip_dogrula(""\xE0\xA0\x80"")",0,0,GECTI
+TC-D62,Birim,"GR-01,FS-01",Hata testi,vekil karakter red,Yok,"sahip_dogrula(""\xED\xA0\x80"")",7,7,GECTI
+TC-D63,Birim,"GR-01,FS-01",BVA,vekil araligin hemen alti kabul,Yok,"sahip_dogrula(""\xED\x9F\xBF"")",0,0,GECTI
+TC-D64,Birim,"GR-01,FS-01",Hata testi,asiri uzun 4 bayt red,Yok,"sahip_dogrula(""\xF0\x80\x80\x80"")",7,7,GECTI
+TC-D65,Birim,"GR-01,FS-01",BVA,4 bayt alt sinir kabul,Yok,"sahip_dogrula(""\xF0\x90\x80\x80"")",0,0,GECTI
+TC-D66,Birim,"GR-01,FS-01",Hata testi,Unicode ust siniri asilir,Yok,"sahip_dogrula(""\xF4\x90\x80\x80"")",7,7,GECTI
+TC-D67,Birim,"GR-01,FS-01",BVA,Unicode ust siniri kabul,Yok,"sahip_dogrula(""\xF4\x8F\xBF\xBF"")",0,0,GECTI
+TC-D30,Birim,GR-02,EP,tam sayi,Yok,"tutar(""200"")",20000,20000,GECTI
+TC-D31,Birim,GR-02,EP,tek ondalik hane,Yok,"tutar(""200.5"")",20050,20050,GECTI
+TC-D32,Birim,GR-02,EP,iki ondalik hane,Yok,"tutar(""200.05"")",20005,20005,GECTI
+TC-D33,Birim,GR-02,BVA,uc ondalik hane,Yok,"tutar(""200.055"")",-1,-1,GECTI
+TC-D34,Birim,GR-02,BVA,noktadan sonra hane yok,Yok,"tutar(""200."")",-1,-1,GECTI
+TC-D35,Birim,GR-02,EP,noktadan once hane yok,Yok,"tutar("".50"")",-1,-1,GECTI
+TC-D36,Birim,GR-02,EP,harf,Yok,"tutar(""abc"")",-1,-1,GECTI
+TC-D37,Birim,GR-02,EP,negatif,Yok,"tutar(""-5"")",-1,-1,GECTI
+TC-D38,Birim,GR-02,EP,virgul,Yok,"tutar(""5,00"")",-1,-1,GECTI
+TC-D39,Birim,GR-02,EP,bos metin,Yok,"tutar("""")",-1,-1,GECTI
+TC-D40,Birim,GR-02,BVA,sifir bicimsel olarak gecerli,Yok,"tutar(""0.00"")",0,0,GECTI
+TC-D41,Birim,GR-02,BVA,en kucuk pozitif tutar,Yok,"tutar(""0.01"")",1,1,GECTI
+TC-D42,Birim,GR-02,Saglamlik,cok buyuk sayi tasmaz,Yok,"tutar(""99999999999999999999999999"")",1000000000,1000000000,GECTI
+TC-D43,Birim,GR-02,EP,sonda bosluk,Yok,"tutar(""5.00 "")",-1,-1,GECTI
+TC-D45,Birim,GR-02,Dongu-2,iki rakamli tam sayi,Yok,"tutar(""10"")",1000,1000,GECTI
+TC-D50,Birim,FR-04,EP,EC gecerli,Yok,"kurum(""EC"")",0,0,GECTI
+TC-D51,Birim,FR-04,EP,CQ gecerli,Yok,"kurum(""CQ"")",1,1,GECTI
+TC-D52,Birim,FR-04,EP,FI gecerli,Yok,"kurum(""FI"")",2,2,GECTI
+TC-D53,Birim,FR-04,EP,kucuk harf gecersiz,Yok,"kurum(""ec"")",-1,-1,GECTI
+TC-D54,Birim,FR-04,EP,bilinmeyen kurum,Yok,"kurum(""XX"")",-1,-1,GECTI
+TC-D55,Birim,FR-01,EP,login taninir,Yok,"komut_coz(""login"")",1,1,GECTI
+TC-D56,Birim,FR-09,EP,changeplan taninir,Yok,"komut_coz(""changeplan"")",10,10,GECTI
+TC-D57,Birim,GR-06,EP,bilinmeyen komut,Yok,"komut_coz(""para_cek"")",0,0,GECTI
+TC-D58,Birim,GR-06,EP,bos komut,Yok,"komut_coz("""")",0,0,GECTI
+TC-O01,Birim,FR-01,EP,aktif hesabi olan girer,"Ahmet 00001 aktif, Ayse 00003 pasif; gruptaki onceki adimlar uygulanmis","standart_oturum_ac(&s, ""Ahmet"")",0,0,GECTI
+TC-O02,Birim,FR-01,EP,oturum acik isaretlenir,"Ahmet 00001 aktif, Ayse 00003 pasif; gruptaki onceki adimlar uygulanmis",s.oturum.acik,1,1,GECTI
+TC-O03,Birim,FR-01,EP,standart oturum admin degil,"Ahmet 00001 aktif, Ayse 00003 pasif; gruptaki onceki adimlar uygulanmis",s.oturum.admin,0,0,GECTI
+TC-O04,Birim,FR-01,EP,sadece pasif hesabi olan giremez,"Ahmet 00001 aktif, Ayse 00003 pasif; gruptaki onceki adimlar uygulanmis","standart_oturum_ac(&s, ""Ayse"")",12,12,GECTI
+TC-O05,Birim,FR-01,EP,basarisiz giriste oturum kapali,"Ahmet 00001 aktif, Ayse 00003 pasif; gruptaki onceki adimlar uygulanmis",s.oturum.acik,0,0,GECTI
+TC-O06,Birim,GR-01,EP,buyuk kucuk harf duyarli,"Ahmet 00001 aktif, Ayse 00003 pasif; gruptaki onceki adimlar uygulanmis","standart_oturum_ac(&s, ""ahmet"")",12,12,GECTI
+TC-O10,Birim,FR-01,Karar,giris oncesi login serbest,"Ahmet 00001 aktif, Ayse 00003 pasif; gruptaki onceki adimlar uygulanmis","komut_izni_kontrol(&s.oturum, KOMUT_LOGIN)",0,0,GECTI
+TC-O11,Birim,FR-01,Karar,giris oncesi logout yasak,"Ahmet 00001 aktif, Ayse 00003 pasif; gruptaki onceki adimlar uygulanmis","komut_izni_kontrol(&s.oturum, KOMUT_LOGOUT)",2,2,GECTI
+TC-O12,Birim,GR-06,Karar,bilinmeyen komut once gelir,"Ahmet 00001 aktif, Ayse 00003 pasif; gruptaki onceki adimlar uygulanmis","komut_izni_kontrol(&s.oturum, KOMUT_YOK)",1,1,GECTI
+TC-O13,Birim,FR-01,Karar,ikinci login yasak,"Ahmet 00001 aktif, Ayse 00003 pasif; gruptaki onceki adimlar uygulanmis","komut_izni_kontrol(&s.oturum, KOMUT_LOGIN)",3,3,GECTI
+TC-O14,Birim,FR-05,BVA,standart deposit yapabilir,"Ahmet 00001 aktif, Ayse 00003 pasif; gruptaki onceki adimlar uygulanmis","komut_izni_kontrol(&s.oturum, KOMUT_DEPOSIT)",0,0,GECTI
+TC-O15,Birim,FR-06,BVA,standart create yapamaz,"Ahmet 00001 aktif, Ayse 00003 pasif; gruptaki onceki adimlar uygulanmis","komut_izni_kontrol(&s.oturum, KOMUT_CREATE)",4,4,GECTI
+TC-O16,Birim,FR-09,EP,standart changeplan yapamaz,"Ahmet 00001 aktif, Ayse 00003 pasif; gruptaki onceki adimlar uygulanmis","komut_izni_kontrol(&s.oturum, KOMUT_CHANGEPLAN)",4,4,GECTI
+TC-O17,Birim,FR-06,EP,admin create yapabilir,"Ahmet 00001 aktif, Ayse 00003 pasif; gruptaki onceki adimlar uygulanmis","komut_izni_kontrol(&s.oturum, KOMUT_CREATE)",0,0,GECTI
+TC-O20,Birim,GR-04,BVA,cekim toplami 499.99,"Ahmet 00001 aktif, Ayse 00003 pasif; gruptaki onceki adimlar uygulanmis","limit_kontrol(&s.oturum, KOMUT_WITHDRAWAL, 0, 29999)",0,0,GECTI
+TC-O21,Birim,GR-04,BVA,cekim toplami 500.00,"Ahmet 00001 aktif, Ayse 00003 pasif; gruptaki onceki adimlar uygulanmis","limit_kontrol(&s.oturum, KOMUT_WITHDRAWAL, 0, 30000)",0,0,GECTI
+TC-O22,Birim,GR-04,BVA,cekim toplami 500.01,"Ahmet 00001 aktif, Ayse 00003 pasif; gruptaki onceki adimlar uygulanmis","limit_kontrol(&s.oturum, KOMUT_WITHDRAWAL, 0, 30001)",17,17,GECTI
+TC-O23,Birim,GR-04,BVA,transfer toplami 1000.00,"Ahmet 00001 aktif, Ayse 00003 pasif; gruptaki onceki adimlar uygulanmis","limit_kontrol(&s.oturum, KOMUT_TRANSFER, 0, 40000)",0,0,GECTI
+TC-O24,Birim,GR-04,BVA,transfer toplami 1000.01,"Ahmet 00001 aktif, Ayse 00003 pasif; gruptaki onceki adimlar uygulanmis","limit_kontrol(&s.oturum, KOMUT_TRANSFER, 0, 40001)",17,17,GECTI
+TC-O25,Birim,GR-04,BVA,EC toplami 2000.01,"Ahmet 00001 aktif, Ayse 00003 pasif; gruptaki onceki adimlar uygulanmis","limit_kontrol(&s.oturum, KOMUT_PAYBILL, 0, 1)",17,17,GECTI
+TC-O32,Birim,GR-04,BVA,CQ toplami 1999.99,"Ahmet 00001 aktif, Ayse 00003 pasif; gruptaki onceki adimlar uygulanmis","limit_kontrol(&s.oturum, KOMUT_PAYBILL, 1, 199999)",0,0,GECTI
+TC-O26,Birim,GR-04,BVA,CQ ayri sayilir,"Ahmet 00001 aktif, Ayse 00003 pasif; gruptaki onceki adimlar uygulanmis","limit_kontrol(&s.oturum, KOMUT_PAYBILL, 1, 200000)",0,0,GECTI
+TC-O27,Birim,GR-04,EP,deposit limitsiz,"Ahmet 00001 aktif, Ayse 00003 pasif; gruptaki onceki adimlar uygulanmis","limit_kontrol(&s.oturum, KOMUT_DEPOSIT, 0, 9999999)",0,0,GECTI
+TC-O31,Birim,GR-04,Karar,deposit hicbir toplami artirmaz,"Ahmet 00001 aktif, Ayse 00003 pasif; gruptaki onceki adimlar uygulanmis",s.oturum.cekim_toplami + s.oturum.transfer_toplami + s.oturum.fatura_toplami[0],280000,280000,GECTI
+TC-O28,Birim,FR-10,EP,logout sayaclari sifirlar,"Ahmet 00001 aktif, Ayse 00003 pasif; gruptaki onceki adimlar uygulanmis",s.oturum.cekim_toplami + s.oturum.transfer_toplami + s.oturum.fatura_toplami[0],0,0,GECTI
+TC-O29,Birim,GR-04,EP,admin limitten muaf,"Ahmet 00001 aktif, Ayse 00003 pasif; gruptaki onceki adimlar uygulanmis","limit_kontrol(&s.oturum, KOMUT_WITHDRAWAL, 0, 60000)",0,0,GECTI
+TC-F01,Entegrasyon,FS-01,EP,gecerli kayit okunur,birim_test.csv verilen icerikle olusturulur,"oku(BASLIK ""00001,Ahmet,A,1500.00,SP,7\n"")",1,1,GECTI
+TC-F02,Entegrasyon,FS-01,EP,bakiye kurusa cevrilir,birim_test.csv verilen icerikle olusturulur,s.hesaplar[1].bakiye,150000,150000,GECTI
+TC-F03,Entegrasyon,FS-02,EP,islem sayisi okunur,birim_test.csv verilen icerikle olusturulur,s.hesaplar[1].islem_sayisi,7,7,GECTI
+TC-F04,Entegrasyon,FS-01,Dongu-0,kayitsiz dosya gecerli,birim_test.csv verilen icerikle olusturulur,oku(BASLIK),1,1,GECTI
+TC-F05,Entegrasyon,FS-01,EP,bos dosya reddedilir,birim_test.csv verilen icerikle olusturulur,"oku("""")",0,0,GECTI
+TC-F06,Entegrasyon,FS-01,EP,yanlis baslik,birim_test.csv verilen icerikle olusturulur,"oku(""id,owner\n"")",0,0,GECTI
+TC-F07,Entegrasyon,FS-01,EP,eksik alan,birim_test.csv verilen icerikle olusturulur,"oku(BASLIK ""00001,Ahmet,A,1500.00,SP\n"")",0,0,GECTI
+TC-F08,Entegrasyon,FS-01,EP,fazla alan,birim_test.csv verilen icerikle olusturulur,"oku(BASLIK ""00001,Ahmet,A,1500.00,SP,0,9\n"")",0,0,GECTI
+TC-F09,Entegrasyon,FS-01,EP,gecersiz durum,birim_test.csv verilen icerikle olusturulur,"oku(BASLIK ""00001,Ahmet,X,1500.00,SP,0\n"")",0,0,GECTI
+TC-F10,Entegrasyon,FS-01,EP,gecersiz plan,birim_test.csv verilen icerikle olusturulur,"oku(BASLIK ""00001,Ahmet,A,1500.00,XX,0\n"")",0,0,GECTI
+TC-F11,Entegrasyon,FS-01,EP,tekrarlanan hesap no,birim_test.csv verilen icerikle olusturulur,"oku(BASLIK ""00001,Ahmet,A,1.00,SP,0\n00001,Ayse,A,1.00,SP,0\n"")",0,0,GECTI
+TC-F12,Entegrasyon,GR-03,BVA,bakiye 99999.99 kabul,birim_test.csv verilen icerikle olusturulur,"oku(BASLIK ""00001,Ahmet,A,99999.99,SP,0\n"")",1,1,GECTI
+TC-F13,Entegrasyon,GR-03,BVA,bakiye 100000.00 red,birim_test.csv verilen icerikle olusturulur,"oku(BASLIK ""00001,Ahmet,A,100000.00,SP,0\n"")",0,0,GECTI
+TC-F14,Entegrasyon,FS-01,EP,tek ondalikli bakiye red,birim_test.csv verilen icerikle olusturulur,"oku(BASLIK ""00001,Ahmet,A,1500.0,SP,0\n"")",0,0,GECTI
+TC-F15,Entegrasyon,FS-01,EP,kisa bakiye red,birim_test.csv verilen icerikle olusturulur,"oku(BASLIK ""00001,Ahmet,A,15,SP,0\n"")",0,0,GECTI
+TC-F16,Entegrasyon,FS-01,EP,harfli bakiye red,birim_test.csv verilen icerikle olusturulur,"oku(BASLIK ""00001,Ahmet,A,1a.00,SP,0\n"")",0,0,GECTI
+TC-F17,Entegrasyon,FS-02,EP,negatif sayac red,birim_test.csv verilen icerikle olusturulur,"oku(BASLIK ""00001,Ahmet,A,1.00,SP,-1\n"")",0,0,GECTI
+TC-F18,Entegrasyon,FS-02,EP,bos sayac red,birim_test.csv verilen icerikle olusturulur,"oku(BASLIK ""00001,Ahmet,A,1.00,SP,\n"")",0,0,GECTI
+TC-F19,Entegrasyon,FS-02,BVA,10 haneli sayac red,birim_test.csv verilen icerikle olusturulur,"oku(BASLIK ""00001,Ahmet,A,1.00,SP,1234567890\n"")",0,0,GECTI
+TC-F24,Entegrasyon,FS-02,BVA,9 haneli sayac kabul,birim_test.csv verilen icerikle olusturulur,"oku(BASLIK ""00001,Ahmet,A,1.00,SP,123456789\n"")",1,1,GECTI
+TC-F20,Entegrasyon,FS-01,EP,gecersiz hesap no,birim_test.csv verilen icerikle olusturulur,"oku(BASLIK ""1,Ahmet,A,1.00,SP,0\n"")",0,0,GECTI
+TC-F21,Entegrasyon,FS-01,EP,gecersiz sahip,birim_test.csv verilen icerikle olusturulur,"oku(BASLIK ""00001,,A,1.00,SP,0\n"")",0,0,GECTI
+TC-F22,Entegrasyon,FS-01,EP,Windows satir sonu kabul,birim_test.csv verilen icerikle olusturulur,"oku(""account_id,owner,status,balance,plan,transaction_count\r\n00001,Ahmet,A,1.00,SP,0\r\n"")",1,1,GECTI
+TC-F25,Entegrasyon,FS-01,Saglamlik,cok uzun kayit satiri,birim_test.csv verilen icerikle olusturulur,"oku(BASLIK ""00001,Ahmet,A,1.00,SP,0"" ""0000000000000000000000000000000000000000000000000000000000000000"" ""0000000000000000000000000000000000000000000000000000000000000000"" ""0000000000000000000000000000000000000000000000000000000000000000"" ""0000000000000000000000000000000000000000000000000000000000000000\n"")",0,0,GECTI
+TC-F23,Entegrasyon,FS-01,EP,olmayan dosya,birim_test.csv verilen icerikle olusturulur,"hesaplari_oku(&s, ""yok.csv"")",0,0,GECTI
+TC-F30,Entegrasyon,GR-06,BVA,tampona tam sigan satir,birim_test.csv verilen icerikle olusturulur,"satir_oku(dosya, satir, 6)",0,0,GECTI
+TC-F31,Entegrasyon,GR-06,BVA,bir karakter uzun satir,birim_test.csv verilen icerikle olusturulur,"satir_oku(dosya, satir, 6)",1,1,GECTI
+TC-F32,Entegrasyon,GR-06,BVA,dosya sonu,birim_test.csv verilen icerikle olusturulur,"satir_oku(dosya, satir, 6)",2,2,GECTI
+TC-F40,Entegrasyon,FS-01,EP,hesaplar no sirasiyla yazilir,birim_test.csv verilen icerikle olusturulur,"dosya_esit(BASLIK ""00002,Ali,A,10.00,SP,0\n00007,Ayse,D,0.05,NP,2\n"")",1,1,GECTI
+TC-F41,Entegrasyon,FS-03,Dongu-0,islem yoksa sadece baslik,birim_test.csv verilen icerikle olusturulur,"dosya_esit(""command,account_id,target_id,owner,amount,company\n"")",1,1,GECTI
+TC-F42,Entegrasyon,FS-03,Dongu-1,disable alanlari bos kalir,birim_test.csv verilen icerikle olusturulur,"dosya_esit(""command,account_id,target_id,owner,amount,company\ndisable,00002,,,,\n"")",1,1,GECTI
+TC-F43,Entegrasyon,FS-03,Dongu-cok,gecmis dizisi buyur,birim_test.csv verilen icerikle olusturulur,s.gecmis.adet,41,41,GECTI
+TC-F44,Entegrasyon,FS-01,Saglamlik,yazilamayan yol bildirilir,birim_test.csv verilen icerikle olusturulur,"oturumu_kaydet(&s, ""yok_klasor/a.csv"", ""yok_klasor/b.csv"")",0,0,GECTI
+TC-F45,Entegrasyon,FS-03,Saglamlik,gecmis yazilamazsa bildirilir,birim_test.csv verilen icerikle olusturulur,"oturumu_kaydet(&s, YOL, ""yok_klasor/b.csv"")",0,0,GECTI
+TC-H01,Entegrasyon,FR-06,BVA,sifir bakiyeyle acilir,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis","hesap_olustur(&s, 10, ""Can"", 0)",0,0,GECTI
+TC-H02,Entegrasyon,FS-02,EP,yeni hesabin sayaci 1,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis",s.hesaplar[10].islem_sayisi,1,1,GECTI
+TC-H03,Entegrasyon,FR-06,EP,yeni hesap SP planinda,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis","strcmp(s.hesaplar[10].plan, ""SP"")",0,0,GECTI
+TC-H04,Entegrasyon,FR-06,EP,ayni no tekrar acilmaz,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis","hesap_olustur(&s, 1, ""Can"", 0)",20,20,GECTI
+TC-H05,Entegrasyon,GR-03,BVA,99999.99 baslangic kabul,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis","hesap_olustur(&s, 11, ""Can"", 9999999)",0,0,GECTI
+TC-H06,Entegrasyon,GR-03,BVA,100000.00 baslangic red,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis","hesap_olustur(&s, 12, ""Can"", 10000000)",19,19,GECTI
+TC-H07,Entegrasyon,FR-06,EP,yeni hesap silinemez,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis","hesap_sil(&s, 10, ""Can"")",15,15,GECTI
+TC-H08,Entegrasyon,FR-06,EP,pasif hesabin nosu da dolu,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis","hesap_olustur(&s, 3, ""Can"", 0)",20,20,GECTI
+TC-H10,Entegrasyon,FR-07,EP,aktif hesap silinir,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis","hesap_sil(&s, 1, ""Ahmet"")",0,0,GECTI
+TC-H11,Entegrasyon,FR-07,EP,silinen hesap bulunmaz,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis","hesap_bul(&s, 1) == NULL",1,1,GECTI
+TC-H12,Entegrasyon,FR-07,EP,silinen no tekrar kullanilmaz,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis","hesap_olustur(&s, 1, ""Can"", 0)",21,21,GECTI
+TC-H13,Entegrasyon,FR-07,EP,pasif hesap silinir,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis","hesap_sil(&s, 3, ""Ayse"")",0,0,GECTI
+TC-H14,Entegrasyon,FR-07,EP,yanlis sahip,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis","hesap_sil(&s, 2, ""Ahmet"")",14,14,GECTI
+TC-H15,Entegrasyon,FR-07,EP,olmayan hesap,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis","hesap_sil(&s, 50, ""Ahmet"")",13,13,GECTI
+TC-H20,Entegrasyon,FR-08,EP,aktif hesap pasiflesir,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis","hesap_pasiflestir(&s, 1, ""Ahmet"")",0,0,GECTI
+TC-H21,Entegrasyon,FR-08,Cikti,durum D olur,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis",s.hesaplar[1].durum,68,68,GECTI
+TC-H22,Entegrasyon,FS-02,EP,disable sayaci artirir,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis",s.hesaplar[1].islem_sayisi,1,1,GECTI
+TC-H23,Entegrasyon,FR-08,EP,pasif hesap tekrar pasiflesmez,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis","hesap_pasiflestir(&s, 1, ""Ahmet"")",16,16,GECTI
+TC-H24,Entegrasyon,FR-09,EP,SP plani NP olur,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis","plan_degistir(&s, 1, ""Ahmet"")",0,0,GECTI
+TC-H25,Entegrasyon,FR-09,Cikti,plan NP yazilir,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis","strcmp(s.hesaplar[1].plan, ""NP"")",0,0,GECTI
+TC-H26,Entegrasyon,FS-02,EP,changeplan sayaci artirir,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis",s.hesaplar[1].islem_sayisi,1,1,GECTI
+TC-H27,Entegrasyon,FR-09,EP,tekrar degisim red,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis","plan_degistir(&s, 1, ""Ahmet"")",22,22,GECTI
+TC-H28,Entegrasyon,FR-09,EP,pasif hesabin plani degismez,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis","plan_degistir(&s, 3, ""Ayse"")",16,16,GECTI
+TC-H29,Entegrasyon,GR-06,EP,red sonrasi gecmis ayni,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis",s.gecmis.adet,1,1,GECTI
+TC-H36,Entegrasyon,FR-08,EP,disable yanlis sahip red,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis","hesap_pasiflestir(&s, 1, ""Mehmet"")",14,14,GECTI
+TC-H37,Entegrasyon,FR-09,EP,changeplan yanlis sahip red,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis","plan_degistir(&s, 1, ""Mehmet"")",14,14,GECTI
+TC-H34,Entegrasyon,FS-02,Hata testi,sayac doluysa disable red,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis","hesap_pasiflestir(&s, 1, ""Ahmet"")",23,23,GECTI
+TC-H38,Entegrasyon,"FS-02,FR-07",BVA,sayac doluysa da silinebilir,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis","hesap_sil(&s, 1, ""Ahmet"")",0,0,GECTI
+TC-H35,Entegrasyon,FR-06,EP,acilan hesap sonraki oturumda kullanilir,"Ahmet 00001 SP, Mehmet 00002 NP, Ayse 00003 pasif; admin oturumu; gruptaki onceki adimlar uygulanmis","hesap_pasiflestir(&s, 10, ""Can"")",0,0,GECTI
+TC-I01,Entegrasyon,"FR-02,GR-05",BVA,500.05 bakiyeden 500 cekilir,"Ahmet 00001 SP 500.05 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","para_cek(&s, 1, """", 50000)",0,0,GECTI
+TC-I02,Entegrasyon,GR-05,BVA,bakiye tam sifir kalir,"Ahmet 00001 SP 500.05 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis",s.hesaplar[1].bakiye,0,0,GECTI
+TC-I26,Entegrasyon,GR-05,BVA,500.06 bakiyeden 500 cekilir,"Ahmet 00001 SP 500.06 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","para_cek(&s, 1, """", 50000)",0,0,GECTI
+TC-I03,Entegrasyon,GR-05,BVA,500.04 bakiyeden 500 cekilmez,"Ahmet 00001 SP 500.04 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","para_cek(&s, 1, """", 50000)",18,18,GECTI
+TC-I04,Entegrasyon,GR-06,BVA,red sonrasi bakiye ayni,"Ahmet 00001 SP 500.04 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis",s.hesaplar[1].bakiye,50004,50004,GECTI
+TC-I05,Entegrasyon,GR-06,EP,red sonrasi limit sayaci ayni,"Ahmet 00001 SP 500.04 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis",s.oturum.cekim_toplami,0,0,GECTI
+TC-I06,Entegrasyon,GR-02,BVA,sifir tutar red,"Ahmet 00001 SP 500.04 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","para_cek(&s, 1, """", 0)",10,10,GECTI
+TC-I07,Entegrasyon,FR-01,EP,baskasinin hesabi red,"Ahmet 00001 SP 500.04 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","para_cek(&s, 2, ""Mehmet"", 100)",14,14,GECTI
+TC-I08,Entegrasyon,FR-02,EP,olmayan hesap red,"Ahmet 00001 SP 500.04 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","para_cek(&s, 9, """", 100)",13,13,GECTI
+TC-I09,Entegrasyon,"FR-03,GR-05",BVA,transfer bakiyeyi sifira indirebilir,"Ahmet 00001 SP 100.05 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","transfer_yap(&s, 1, """", 2, 10000)",0,0,GECTI
+TC-I10,Entegrasyon,FR-03,EP,transfer kabul,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","transfer_yap(&s, 1, """", 2, 10000)",0,0,GECTI
+TC-I11,Entegrasyon,"FR-03,GR-05",EP,kaynaktan tutar ve ucret duser,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis",s.hesaplar[1].bakiye,139995,139995,GECTI
+TC-I12,Entegrasyon,FR-03,EP,hedefe tam tutar gecer,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis",s.hesaplar[2].bakiye,40000,40000,GECTI
+TC-I13,Entegrasyon,FS-02,EP,iki hesabin sayaci da artar,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis",s.hesaplar[1].islem_sayisi + s.hesaplar[2].islem_sayisi,2,2,GECTI
+TC-I14,Entegrasyon,FR-03,EP,ayni hesaba transfer red,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","transfer_yap(&s, 1, """", 1, 100)",11,11,GECTI
+TC-I15,Entegrasyon,GR-03,EP,pasif hedef red,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","transfer_yap(&s, 1, """", 3, 100)",16,16,GECTI
+TC-I16,Entegrasyon,FR-03,EP,olmayan hedef red,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","transfer_yap(&s, 1, """", 9, 100)",13,13,GECTI
+TC-I17,Entegrasyon,GR-03,BVA,hedef 100000.00 olamaz,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","transfer_yap(&s, 1, """", 2, 100)",19,19,GECTI
+TC-I18,Entegrasyon,GR-03,BVA,hedef 99999.99 olabilir,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","transfer_yap(&s, 1, """", 2, 99)",0,0,GECTI
+TC-I19,Entegrasyon,GR-02,BVA,sifir transfer red,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","transfer_yap(&s, 1, """", 2, 0)",10,10,GECTI
+TC-I20,Entegrasyon,"FR-05,GR-05",BVA,0.04 yatirma ucreti karsilamaz,"Ahmet 00001 SP 0.00 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","para_yatir(&s, 1, """", 4)",18,18,GECTI
+TC-I21,Entegrasyon,"FR-05,GR-05",BVA,0.05 yatirma bakiyeyi 0 birakir,"Ahmet 00001 SP 0.00 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","para_yatir(&s, 1, """", 5)",0,0,GECTI
+TC-I22,Entegrasyon,"FR-05,GR-03",BVA,ucret sonrasi 100000.00 red,"Ahmet 00001 SP 99999.00 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","para_yatir(&s, 1, """", 105)",19,19,GECTI
+TC-I25,Entegrasyon,"FR-05,GR-03",BVA,ucret sonrasi 99999.98 kabul edilir,"Ahmet 00001 SP 99999.00 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","para_yatir(&s, 1, """", 103)",0,0,GECTI
+TC-I23,Entegrasyon,"FR-05,GR-03",BVA,ucret sonrasi 99999.99 kabul,"Ahmet 00001 SP 99999.00 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","para_yatir(&s, 1, """", 104)",0,0,GECTI
+TC-I24,Entegrasyon,GR-02,BVA,sifir yatirma red,"Ahmet 00001 SP 99999.00 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","para_yatir(&s, 1, """", 0)",10,10,GECTI
+TC-I30,Entegrasyon,FR-04,EP,fatura odenir,"Ahmet 00001 SP 5000.00 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","fatura_ode(&s, 1, """", 0, 200000)",0,0,GECTI
+TC-I31,Entegrasyon,GR-04,BVA,ayni kurumda limit dolu,"Ahmet 00001 SP 5000.00 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","fatura_ode(&s, 1, """", 0, 1)",17,17,GECTI
+TC-I32,Entegrasyon,GR-04,EP,diger kurumun limiti ayri,"Ahmet 00001 SP 5000.00 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","fatura_ode(&s, 1, """", 2, 200000)",0,0,GECTI
+TC-I33,Entegrasyon,GR-05,EP,iki fatura ucreti toplam 0.10,"Ahmet 00001 SP 5000.00 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis",s.hesaplar[1].bakiye,99990,99990,GECTI
+TC-I34,Entegrasyon,GR-05,EP,NP ucreti 0.10,"Ahmet 00001 SP 5000.00 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis",ucret_bul(&s.hesaplar[2]),10,10,GECTI
+TC-I50,Entegrasyon,"FR-01,FR-03",Yol,baskasinin hesabindan transfer red,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","transfer_yap(&s, 2, """", 1, 100)",14,14,GECTI
+TC-I51,Entegrasyon,"FR-03,GR-04",Yol,transfer limiti asilir,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","transfer_yap(&s, 1, """", 2, 100001)",17,17,GECTI
+TC-I53,Entegrasyon,FR-06,Yol,yeni hesaba transfer red,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","transfer_yap(&s, 1, """", 2, 100)",15,15,GECTI
+TC-I52,Entegrasyon,"FR-03,GR-05",BVA,transfer icin 0.01 eksik,"Ahmet 00001 SP 100.04 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","transfer_yap(&s, 1, """", 2, 10000)",18,18,GECTI
+TC-I54,Entegrasyon,GR-06,EP,red sonrasi hedef bakiye ayni,"Ahmet 00001 SP 100.04 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis",s.hesaplar[2].bakiye,30000,30000,GECTI
+TC-I55,Entegrasyon,FS-02,BVA,sayac 999999998 iken islem kabul,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","para_yatir(&s, 1, """", 100)",0,0,GECTI
+TC-I56,Entegrasyon,FS-02,Hata testi,sayac 999999999 iken islem red,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","para_yatir(&s, 1, """", 100)",23,23,GECTI
+TC-I57,Entegrasyon,FS-02,Hata testi,hedef sayaci doluysa transfer red,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL, Ayse 00003 pasif; Ahmet oturumu; gruptaki onceki adimlar uygulanmis","transfer_yap(&s, 1, """", 2, 100)",23,23,GECTI
+TC-H30,Entegrasyon,GR-06,Yol,bellek yoksa create red,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL; realloc her zaman basarisiz","hesap_olustur(&s, 10, ""Can"", 0)",24,24,GECTI
+TC-H31,Entegrasyon,GR-06,Yol,bellek yoksa delete red,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL; realloc her zaman basarisiz","hesap_sil(&s, 1, ""Ahmet"")",24,24,GECTI
+TC-H32,Entegrasyon,GR-06,Yol,bellek yoksa disable red,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL; realloc her zaman basarisiz","hesap_pasiflestir(&s, 1, ""Ahmet"")",24,24,GECTI
+TC-H33,Entegrasyon,GR-06,Yol,bellek yoksa changeplan red,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL; realloc her zaman basarisiz","plan_degistir(&s, 1, ""Ahmet"")",24,24,GECTI
+TC-H39,Entegrasyon,GR-06,Yol,bellek hatasinda hesap degismez,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL; realloc her zaman basarisiz",s.hesaplar[1].durum,65,65,GECTI
+TC-I60,Entegrasyon,GR-06,Yol,bellek yoksa cekim red,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL; realloc her zaman basarisiz","para_cek(&s, 1, ""Ahmet"", 100)",24,24,GECTI
+TC-I61,Entegrasyon,GR-06,Yol,bellek yoksa transfer red,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL; realloc her zaman basarisiz","transfer_yap(&s, 1, ""Ahmet"", 2, 100)",24,24,GECTI
+TC-I62,Entegrasyon,GR-06,Yol,bellek yoksa yatirma red,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL; realloc her zaman basarisiz","para_yatir(&s, 1, ""Ahmet"", 100)",24,24,GECTI
+TC-I63,Entegrasyon,GR-06,Yol,bellek hatasinda bakiye ayni,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL; realloc her zaman basarisiz",s.hesaplar[1].bakiye,150000,150000,GECTI
+TC-F60,Entegrasyon,FS-01,Yol,disk okuma hatasi bildirilir,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL; okuma sirasinda disk hatasi","hesaplari_oku(&s, ""h.csv"")",0,0,GECTI
+TC-F61,Entegrasyon,FR-10,Yol,disk yazma hatasi bildirilir,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL; yazma sirasinda disk hatasi","oturumu_kaydet(&s, ""h.csv"", ""g.csv"")",0,0,GECTI
+TC-F62,Entegrasyon,FR-10,Yol,yazma hatasinda hesap dosyasi ayni,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL; yazma sirasinda disk hatasi","dosya_esit(""h.csv"", ESKI_HESAP)",1,1,GECTI
+TC-F63,Entegrasyon,FR-10,Yol,kapatma hatasi bildirilir,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL; dosya kapatilirken hata","oturumu_kaydet(&s, ""h.csv"", ""g.csv"")",0,0,GECTI
+TC-F64,Entegrasyon,FR-10,Yol,kapatma hatasinda hesap dosyasi ayni,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL; dosya kapatilirken hata","dosya_esit(""h.csv"", ESKI_HESAP)",1,1,GECTI
+TC-F50,Entegrasyon,FR-10,Hata testi,hesaplar degisemezse kayit basarisiz,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL; h.csv yenisiyle degistirilemez","oturumu_kaydet(&s, ""h.csv"", ""g.csv"")",0,0,GECTI
+TC-F51,Entegrasyon,FR-10,Hata testi,eski gecmis geri gelir,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL; h.csv yenisiyle degistirilemez","dosya_esit(""g.csv"", ESKI_GECMIS)",1,1,GECTI
+TC-F54,Entegrasyon,FR-10,Hata testi,eski hesaplar geri gelir,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL; h.csv yenisiyle degistirilemez","dosya_esit(""h.csv"", ESKI_HESAP)",1,1,GECTI
+TC-F52,Entegrasyon,FR-10,Hata testi,gecmis degisemezse kayit basarisiz,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL; g.csv yenisiyle degistirilemez","oturumu_kaydet(&s, ""h.csv"", ""g.csv"")",0,0,GECTI
+TC-F53,Entegrasyon,FR-10,Hata testi,hesap dosyasi eski haliyle kalir,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL; g.csv yenisiyle degistirilemez","dosya_esit(""h.csv"", ESKI_HESAP)",1,1,GECTI
+TC-F55,Entegrasyon,FR-10,Hata testi,hesaplar yedeklenemezse kayit basarisiz,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL; bayat h.csv.bak silinemez, h.csv yedeklenemez ve degistirilemez","oturumu_kaydet(&s, ""h.csv"", ""g.csv"")",0,0,GECTI
+TC-F56,Entegrasyon,FR-10,Hata testi,bayat yedek hesaplarin yerine gecmez,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL; bayat h.csv.bak silinemez, h.csv yedeklenemez ve degistirilemez","dosya_esit(""h.csv"", ESKI_HESAP)",1,1,GECTI
+TC-F57,Entegrasyon,FR-10,Hata testi,gecmis geri gelir,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL; bayat h.csv.bak silinemez, h.csv yedeklenemez ve degistirilemez","dosya_esit(""g.csv"", ESKI_GECMIS)",1,1,GECTI
+TC-F58,Entegrasyon,FR-10,Hata testi,gecmis yedeklenemezse kayit basarisiz,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL; g.csv yedeklenemez, h.csv degistirilemez","oturumu_kaydet(&s, ""h.csv"", ""g.csv"")",0,0,GECTI
+TC-F59,Entegrasyon,FR-10,Hata testi,yedeksiz gecmis kaybolmaz,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL; g.csv yedeklenemez, h.csv degistirilemez","dosya_esit(""g.csv"", ESKI_GECMIS)",1,1,GECTI
+TC-F65,Entegrasyon,FR-10,EP,gecmis dosyasi yokken kayit basarili,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL; bayat h.csv.bak var, engel yok, g.csv yok","oturumu_kaydet(&s, ""h.csv"", ""g.csv"")",1,1,GECTI
+TC-F66,Entegrasyon,FR-10,EP,gecmis dosyasi olusur,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL; bayat h.csv.bak var, engel yok, g.csv yok","dosya_var(""g.csv"")",1,1,GECTI
+TC-F67,Entegrasyon,FR-10,EP,basarili kayitta yedek kalmaz,"Ahmet 00001 SP 1500.00 TL, Mehmet 00002 NP 300.00 TL; bayat h.csv.bak var, engel yok, g.csv yok","dosya_var(""h.csv.bak"") || dosya_var(""g.csv.bak"")",0,0,GECTI
+TC-S01,Sistem,"FR-01,FR-02,FR-03,FR-04,FR-10,GR-04,GR-05,FS-01,FS-02,FS-03",Ornek oturum,Odevdeki 4.3 ornegi birebir calisir,"accounts.csv: 00001,Ahmet,A,1500.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00003,Ayse,D,50.00,SP,0",login > standard > Ahmet > withdrawal > 00001 > 200.00 > withdrawal > 00001 > 300.01 > transfer > 00001 > 00002 > 100.00 > paybill > 00001 > EC > 50.00 > logout,OK / OK / LIMIT_ASILDI / OK / OK / OK,OK / OK / LIMIT_ASILDI / OK / OK / OK,GECTI
+TC-W02,Sistem,"FR-02,GR-04,GR-05,GR-06",BVA,Toplam cekim limitinin ilk kurus ustu,"accounts.csv: 00001,Ahmet,A,1500.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00003,Ayse,D,50.00,SP,0",login > standard > Ahmet > withdrawal > 00001 > 200.00 > withdrawal > 00001 > 300.01 > logout,OK / OK / LIMIT_ASILDI / OK,OK / OK / LIMIT_ASILDI / OK,GECTI
+TC-W03,Sistem,"FR-02,GR-04",BVA,Cekim limiti tum hesaplarda ortak ve dahil,"accounts.csv: 00001,Ahmet,A,5000.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00004,Ahmet,A,5000.00,NP,0 ; 00005,Ahmet,D,100.00,SP,0",login > standard > Ahmet > withdrawal > 00001 > 200 > withdrawal > 00004 > 300 > withdrawal > 00001 > 0.01 > logout,OK / OK / OK / LIMIT_ASILDI / OK,OK / OK / OK / LIMIT_ASILDI / OK,GECTI
+TC-T01,Sistem,"FR-03,GR-04",BVA,Transfer limiti 1000.00 dahil,"accounts.csv: 00001,Ahmet,A,5000.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00004,Ahmet,A,5000.00,NP,0 ; 00005,Ahmet,D,100.00,SP,0",login > standard > Ahmet > transfer > 00001 > 00002 > 999.99 > transfer > 00001 > 00002 > 0.02 > transfer > 00001 > 00002 > 0.01 > logout,OK / OK / LIMIT_ASILDI / OK / OK,OK / OK / LIMIT_ASILDI / OK / OK,GECTI
+TC-T02,Sistem,"FR-03,GR-03,GR-06",EP,Gecersiz hedefler reddedilir,"accounts.csv: 00001,Ahmet,A,5000.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00004,Ahmet,A,5000.00,NP,0 ; 00005,Ahmet,D,100.00,SP,0",login > standard > Ahmet > transfer > 00001 > 00001 > 1 > transfer > 00001 > 00005 > 1 > transfer > 00001 > 00077 > 1 > transfer > 00001 > 7 > 1 > logout,OK / AYNI_HESAP / HESAP_PASIF / HESAP_YOK / GECERSIZ_HESAP_NO / OK,OK / AYNI_HESAP / HESAP_PASIF / HESAP_YOK / GECERSIZ_HESAP_NO / OK,GECTI
+TC-T03,Sistem,"FR-03,GR-03",EP,Gelen transfer ayni oturumda kullanilir,"accounts.csv: 00001,Ahmet,A,200.00,SP,0 ; 00004,Ahmet,A,0.50,NP,0",login > standard > Ahmet > withdrawal > 00004 > 100 > transfer > 00001 > 00004 > 100 > withdrawal > 00004 > 100 > logout,OK / BAKIYE_YETERSIZ / OK / OK / OK,OK / BAKIYE_YETERSIZ / OK / OK / OK,GECTI
+TC-P01,Sistem,"FR-04,GR-04",BVA,Fatura limiti kurum basina ayri,"accounts.csv: 00001,Ahmet,A,5000.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00004,Ahmet,A,5000.00,NP,0 ; 00005,Ahmet,D,100.00,SP,0",login > standard > Ahmet > paybill > 00001 > EC > 2000 > paybill > 00001 > EC > 0.01 > paybill > 00001 > CQ > 2000 > paybill > 00004 > FI > 2000 > logout,OK / OK / LIMIT_ASILDI / OK / OK / OK,OK / OK / LIMIT_ASILDI / OK / OK / OK,GECTI
+TC-P02,Sistem,"FR-04,GR-06",EP,Gecersiz kurum kodu,"accounts.csv: 00001,Ahmet,A,1500.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00003,Ayse,D,50.00,SP,0",login > standard > Ahmet > paybill > 00001 > XX > 10 > logout,OK / GECERSIZ_KURUM / OK,OK / GECERSIZ_KURUM / OK,GECTI
+TC-Y01,Sistem,"FR-05,GR-05",EP,Yatirilan para ayni oturumda kullanilir,"accounts.csv: 00001,Ahmet,A,100.00,SP,0",login > standard > Ahmet > deposit > 00001 > 100.5 > withdrawal > 00001 > 100.45 > logout,OK / OK / OK / OK,OK / OK / OK / OK,GECTI
+TC-L01,Sistem,FR-01,EP,Login oncesi her komut reddedilir,"accounts.csv: 00001,Ahmet,A,1500.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00003,Ayse,D,50.00,SP,0",logout > withdrawal > create > login > standard > Ahmet > logout,GIRIS_GEREKLI / GIRIS_GEREKLI / GIRIS_GEREKLI / OK / OK,GIRIS_GEREKLI / GIRIS_GEREKLI / GIRIS_GEREKLI / OK / OK,GECTI
+TC-L02,Sistem,FR-01,EP,Basarisiz login sonrasi yeniden denenir,"accounts.csv: 00001,Ahmet,A,1500.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00003,Ayse,D,50.00,SP,0",login > misafir > login > standard > Zeki > login > standard >  > logout > login > standard > Ahmet > logout,GECERSIZ_OTURUM_TURU / MUSTERI_YOK / GECERSIZ_SAHIP / GIRIS_GEREKLI / OK / OK,GECERSIZ_OTURUM_TURU / MUSTERI_YOK / GECERSIZ_SAHIP / GIRIS_GEREKLI / OK / OK,GECTI
+TC-L03,Sistem,FR-01,EP,Ikinci login oturumu bozmaz,"accounts.csv: 00001,Ahmet,A,1500.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00003,Ayse,D,50.00,SP,0",login > standard > Ahmet > login > withdrawal > 00001 > 10 > logout,OK / OTURUM_ACIK / OK / OK,OK / OTURUM_ACIK / OK / OK,GECTI
+TC-L04,Sistem,"FR-01,FR-06,FR-07,FR-08,FR-09",EP,Standart oturumda yonetim komutlari yasak,"accounts.csv: 00001,Ahmet,A,1500.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00003,Ayse,D,50.00,SP,0",login > standard > Ahmet > create > delete > disable > changeplan > logout,OK / YETKI_YOK / YETKI_YOK / YETKI_YOK / YETKI_YOK / OK,OK / YETKI_YOK / YETKI_YOK / YETKI_YOK / YETKI_YOK / OK,GECTI
+TC-L05,Sistem,FR-01,EP,Standart kullanici baskasinin ve kendi pasif hesabini kullanamaz,"accounts.csv: 00001,Ahmet,A,5000.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00004,Ahmet,A,5000.00,NP,0 ; 00005,Ahmet,D,100.00,SP,0",login > standard > Ahmet > withdrawal > 00002 > 1 > withdrawal > 00005 > 1 > logout,OK / SAHIP_UYUSMUYOR / HESAP_PASIF / OK,OK / SAHIP_UYUSMUYOR / HESAP_PASIF / OK,GECTI
+TC-A01,Sistem,"FR-01,GR-04,GR-05",EP,Admin limitten muaf ama ucret oder,"accounts.csv: 00001,Ahmet,A,5000.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00004,Ahmet,A,5000.00,NP,0 ; 00005,Ahmet,D,100.00,SP,0",login > admin > withdrawal > 00001 > Ahmet > 600 > transfer > 00004 > Ahmet > 00002 > 1500 > paybill > 00001 > Ahmet > EC > 2500 > logout,OK / OK / OK / OK / OK,OK / OK / OK / OK / OK,GECTI
+TC-A02,Sistem,"FR-01,GR-06",EP,Admin yanlis sahip adi girer,"accounts.csv: 00001,Ahmet,A,1500.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00003,Ayse,D,50.00,SP,0","login > admin > deposit > 00001 > Mehmet > 10 > deposit > 00001 > a,b > 10 > logout",OK / SAHIP_UYUSMUYOR / GECERSIZ_SAHIP / OK,OK / SAHIP_UYUSMUYOR / GECERSIZ_SAHIP / OK,GECTI
+TC-A03,Sistem,"FR-06,FS-02,FS-03",EP,Acilan hesap ayni oturumda kullanilamaz,"accounts.csv: 00001,Ahmet,A,1500.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00003,Ayse,D,50.00,SP,0",login > admin > create > 00010 > Can Er > 0 > deposit > 00010 > Can Er > 5 > transfer > 00001 > Ahmet > 00010 > 5 > delete > 00010 > Can Er > create > 00010 > Baska > 0 > logout,OK / OK / YENI_HESAP / YENI_HESAP / YENI_HESAP / HESAP_VAR / OK,OK / OK / YENI_HESAP / YENI_HESAP / YENI_HESAP / HESAP_VAR / OK,GECTI
+TC-A04,Sistem,"FR-07,FR-08,FS-03",EP,"Pasiflestir sonra sil, no tekrar kullanilmaz","accounts.csv: 00001,Ahmet,A,1500.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00003,Ayse,D,50.00,SP,0",login > admin > disable > 00001 > Ahmet > withdrawal > 00001 > Ahmet > 1 > delete > 00001 > Ahmet > create > 00001 > Can > 0 > delete > 00001 > Ahmet > logout,OK / OK / HESAP_PASIF / OK / NO_SILINMIS / HESAP_YOK / OK,OK / OK / HESAP_PASIF / OK / NO_SILINMIS / HESAP_YOK / OK,GECTI
+TC-A05,Sistem,"FR-09,GR-05",EP,Plan degisince ucret 0.10 olur,"accounts.csv: 00001,Ahmet,A,1500.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00003,Ayse,D,50.00,SP,0",login > admin > changeplan > 00001 > Ahmet > withdrawal > 00001 > Ahmet > 100 > changeplan > 00001 > Ahmet > changeplan > 00003 > Ayse > logout,OK / OK / OK / ZATEN_NP / HESAP_PASIF / OK,OK / OK / OK / ZATEN_NP / HESAP_PASIF / OK,GECTI
+TC-A06,Sistem,"FR-06,GR-03",BVA,Baslangic bakiyesi sinirlari,"accounts.csv: 00001,Ahmet,A,1500.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00003,Ayse,D,50.00,SP,0",login > admin > create > 99999 > Son > 99999.99 > create > 00020 > Fazla > 100000 > logout,OK / OK / BAKIYE_UST_SINIR / OK,OK / OK / BAKIYE_UST_SINIR / OK,GECTI
+TC-X01,Sistem,FR-10,EP,Logout oncesi girdi biterse dosyalar degismez,"accounts.csv: 00001,Ahmet,A,1500.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00003,Ayse,D,50.00,SP,0",login > standard > Ahmet > withdrawal > 00001 > 10,OK / OK / EKSIK_OTURUM,OK / OK / EKSIK_OTURUM,GECTI
+TC-X02,Sistem,FR-10,EP,Parametre ortasinda girdi biter,"accounts.csv: 00001,Ahmet,A,1500.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00003,Ayse,D,50.00,SP,0",login > standard > Ahmet > withdrawal > 00001,OK / EKSIK_OTURUM,OK / EKSIK_OTURUM,GECTI
+TC-X03,Sistem,FR-10,Dongu-0,Tamamen bos girdi,"accounts.csv: 00001,Ahmet,A,1500.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00003,Ayse,D,50.00,SP,0",,EKSIK_OTURUM,EKSIK_OTURUM,GECTI
+TC-X04,Sistem,"FR-10,FS-03",EP,Islemsiz oturum gecmisi sadece baslikla degistirir,"accounts.csv: 00001,Ahmet,A,1500.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00003,Ayse,D,50.00,SP,0",login > standard > Ahmet > logout,OK / OK,OK / OK,GECTI
+TC-X05,Sistem,FR-10,EP,Her soruda girdi bitebilir,"accounts.csv: 00001,Ahmet,A,1500.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00003,Ayse,D,50.00,SP,0",login > admin > paybill > 00001 > Ahmet,OK / EKSIK_OTURUM,OK / EKSIK_OTURUM,GECTI
+TC-X06,Sistem,FR-10,EP,Login sorusunda girdi biter,"accounts.csv: 00001,Ahmet,A,1500.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00003,Ayse,D,50.00,SP,0",login,EKSIK_OTURUM,EKSIK_OTURUM,GECTI
+TC-X07,Sistem,FR-10,EP,Isim sorusunda girdi biter,"accounts.csv: 00001,Ahmet,A,1500.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00003,Ayse,D,50.00,SP,0",login > standard,EKSIK_OTURUM,EKSIK_OTURUM,GECTI
+TC-X08,Sistem,FR-10,EP,Admin sahip sorusunda girdi biter,"accounts.csv: 00001,Ahmet,A,1500.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00003,Ayse,D,50.00,SP,0",login > admin > delete > 00001,OK / EKSIK_OTURUM,OK / EKSIK_OTURUM,GECTI
+TC-X09,Sistem,FR-10,Saglamlik,Kayit yapilamazsa bildirilir ve dosyalar korunur,"accounts.csv: 00001,Ahmet,A,1500.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00003,Ayse,D,50.00,SP,0 ; gecici dosya olusturulamaz",login > standard > Ahmet > withdrawal > 00001 > 10 > logout,OK / OK / DOSYA_YAZILAMADI,OK / OK / DOSYA_YAZILAMADI,GECTI
+TC-C01,Sistem,FS-01,EP,accounts.csv yoksa program durur,accounts.csv yok,login > standard > Ahmet > logout,DOSYA_OKUNAMADI,DOSYA_OKUNAMADI,GECTI
+TC-C02,Sistem,FS-01,EP,Bozuk kayit varsa program durur ve dosya degismez,"accounts.csv: 00001,Ahmet,A,1500.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00003,Ayse,D,50.00,SP,0 ; bozuk satir",login > admin > logout,DOSYA_OKUNAMADI,DOSYA_OKUNAMADI,GECTI
+TC-C03,Sistem,FS-01,EP,Sirasiz dosya artan no ile kaydedilir,"accounts.csv: 00009,Can,A,1.00,SP,4 ; 00002,Mehmet,A,300.00,NP,0",login > admin > logout,OK / OK,OK / OK,GECTI
+TC-C04,Sistem,"FS-01,FS-02",Hata testi,"Sayac ust sinirda durur, kaydedilen dosya okunabilir kalir","accounts.csv: 00001,Ahmet,A,100.00,SP,999999998",login > standard > Ahmet > deposit > 00001 > 10 > deposit > 00001 > 10 > logout,OK / OK / SAYAC_DOLU / OK,OK / OK / SAYAC_DOLU / OK,GECTI
+TC-G01,Sistem,"GR-02,GR-06",Saglamlik,Bozuk tutarlar,"accounts.csv: 00001,Ahmet,A,1500.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00003,Ayse,D,50.00,SP,0",login > standard > Ahmet > withdrawal > 00001 > abc > withdrawal > 00001 > -5 > withdrawal > 00001 > 1.234 > withdrawal > 00001 > 0 > withdrawal > 12X45 > 10 > deposit > 00001 > 9999999999999999999999999999999999999999 > logout,OK / GECERSIZ_TUTAR / GECERSIZ_TUTAR / GECERSIZ_TUTAR / TUTAR_SIFIR / GECERSIZ_HESAP_NO / BAKIYE_UST_SINIR / OK,OK / GECERSIZ_TUTAR / GECERSIZ_TUTAR / GECERSIZ_TUTAR / TUTAR_SIFIR / GECERSIZ_HESAP_NO / BAKIYE_UST_SINIR / OK,GECTI
+TC-G02,Sistem,GR-06,Saglamlik,"Bilinmeyen, bos ve cok uzun komut","accounts.csv: 00001,Ahmet,A,1500.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00003,Ayse,D,50.00,SP,0", > xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx > login > standard > Ahmet > para_cek > WITHDRAWAL > withdrawal > 00001 > 0000000000000000000000000000000000000000 > logout,GECERSIZ_KOMUT / GECERSIZ_KOMUT / OK / GECERSIZ_KOMUT / GECERSIZ_KOMUT / GECERSIZ_TUTAR / OK,GECERSIZ_KOMUT / GECERSIZ_KOMUT / OK / GECERSIZ_KOMUT / GECERSIZ_KOMUT / GECERSIZ_TUTAR / OK,GECTI
+TC-G03,Sistem,GR-06,Karar,Bicim hatasi is kuralindan once bildirilir,"accounts.csv: 00001,Ahmet,A,1500.00,SP,0 ; 00002,Mehmet,A,300.00,NP,0 ; 00003,Ayse,D,50.00,SP,0",login > standard > Ahmet > withdrawal > 00077 > abc > withdrawal > 00077 > 0 > withdrawal > 00001 > 9000 > logout,OK / GECERSIZ_TUTAR / TUTAR_SIFIR / LIMIT_ASILDI / OK,OK / GECERSIZ_TUTAR / TUTAR_SIFIR / LIMIT_ASILDI / OK,GECTI
+TC-R01,Sistem,"GR-06,GR-03,GR-04,GR-05,FS-02,FS-03",Rastgele,200 oturum 3781 komut bagimsiz Python modeliyle karsilastirilir (tohum 2026),Her oturum icin rastgele 6 hesap,rastgele.senaryo_uret,kalan=[],kalan=[],GECTI
+TC-R02,Sistem,"GR-06,FR-10",Shotgun,100 rastgele bayt girdisi cokme yapmaz ve dosyalari degistirmez (tohum 2026),accounts.csv: Ahmet 1500.00 TL,rastgele.cop_uret,kalan=[],kalan=[],GECTI

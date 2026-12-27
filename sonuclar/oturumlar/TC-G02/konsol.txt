@@ -1,0 +1,7 @@
+Komut> HATA [GECERSIZ_KOMUT]: Bilinmeyen komut.
+Komut> HATA [GECERSIZ_KOMUT]: Bilinmeyen komut.
+Komut> Oturum turu (standard/admin): Hesap sahibi: OK: standard oturumu acildi.
+Komut> HATA [GECERSIZ_KOMUT]: Bilinmeyen komut.
+Komut> HATA [GECERSIZ_KOMUT]: Bilinmeyen komut.
+Komut> Hesap no: Tutar (TL): HATA [GECERSIZ_TUTAR]: Tutar rakam ve en fazla iki ondalik hane icermeli.
+Komut> OK: logout tamamlandi. Dosyalar kaydedildi.

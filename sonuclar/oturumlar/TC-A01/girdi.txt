@@ -1,0 +1,17 @@
+login
+admin
+withdrawal
+00001
+Ahmet
+600
+transfer
+00004
+Ahmet
+00002
+1500
+paybill
+00001
+Ahmet
+EC
+2500
+logout

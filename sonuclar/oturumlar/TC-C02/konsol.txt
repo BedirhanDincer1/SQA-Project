@@ -1,0 +1,1 @@
+Komut> Oturum turu (standard/admin): HATA [DOSYA_OKUNAMADI]: accounts.csv yok veya gecersiz kayit iceriyor.

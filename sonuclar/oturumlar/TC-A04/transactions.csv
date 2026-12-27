@@ -1,0 +1,3 @@
+command,account_id,target_id,owner,amount,company
+disable,00001,,,,
+delete,00001,,,,

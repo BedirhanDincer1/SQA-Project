@@ -1,0 +1,6 @@
+Komut> Oturum turu (standard/admin): HATA [GECERSIZ_OTURUM_TURU]: Oturum turu standard veya admin olmali.
+Komut> Oturum turu (standard/admin): Hesap sahibi: HATA [MUSTERI_YOK]: Bu isimle aktif hesap bulunamadi.
+Komut> Oturum turu (standard/admin): Hesap sahibi: HATA [GECERSIZ_SAHIP]: Isim 1-20 karakter olmali, virgul ve cift tirnak icermemeli.
+Komut> HATA [GIRIS_GEREKLI]: Once login yapmalisiniz.
+Komut> Oturum turu (standard/admin): Hesap sahibi: OK: standard oturumu acildi.
+Komut> OK: logout tamamlandi. Dosyalar kaydedildi.

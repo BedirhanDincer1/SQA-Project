@@ -1,0 +1,6 @@
+Komut> Oturum turu (standard/admin): Hesap sahibi: OK: standard oturumu acildi.
+Komut> Hesap no: Kurum (EC/CQ/FI): Tutar (TL): OK: paybill tamamlandi. Hesap 00001 bakiye 2999.95 TL
+Komut> Hesap no: Kurum (EC/CQ/FI): Tutar (TL): HATA [LIMIT_ASILDI]: Oturum limiti asiliyor.
+Komut> Hesap no: Kurum (EC/CQ/FI): Tutar (TL): OK: paybill tamamlandi. Hesap 00001 bakiye 999.90 TL
+Komut> Hesap no: Kurum (EC/CQ/FI): Tutar (TL): OK: paybill tamamlandi. Hesap 00004 bakiye 2999.90 TL
+Komut> OK: logout tamamlandi. Dosyalar kaydedildi.

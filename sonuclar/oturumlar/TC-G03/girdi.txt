@@ -1,0 +1,13 @@
+login
+standard
+Ahmet
+withdrawal
+00077
+abc
+withdrawal
+00077
+0
+withdrawal
+00001
+9000
+logout

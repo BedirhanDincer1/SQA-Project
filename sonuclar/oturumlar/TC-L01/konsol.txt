@@ -1,0 +1,5 @@
+Komut> HATA [GIRIS_GEREKLI]: Once login yapmalisiniz.
+Komut> HATA [GIRIS_GEREKLI]: Once login yapmalisiniz.
+Komut> HATA [GIRIS_GEREKLI]: Once login yapmalisiniz.
+Komut> Oturum turu (standard/admin): Hesap sahibi: OK: standard oturumu acildi.
+Komut> OK: logout tamamlandi. Dosyalar kaydedildi.

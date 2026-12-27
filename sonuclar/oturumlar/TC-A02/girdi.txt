@@ -1,0 +1,11 @@
+login
+admin
+deposit
+00001
+Mehmet
+10
+deposit
+00001
+a,b
+10
+logout

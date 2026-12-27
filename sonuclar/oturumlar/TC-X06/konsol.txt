@@ -1,0 +1,2 @@
+Komut> Oturum turu (standard/admin): 
+HATA [EKSIK_OTURUM]: Girdi logout oncesi bitti, degisiklikler kaydedilmedi.

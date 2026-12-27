@@ -1,0 +1,4 @@
+Komut> Oturum turu (standard/admin): Hesap sahibi: OK: standard oturumu acildi.
+Komut> Hesap no: Tutar (TL): HATA [SAHIP_UYUSMUYOR]: Hesap bu musteriye ait degil.
+Komut> Hesap no: Tutar (TL): HATA [HESAP_PASIF]: Hesap pasif durumda.
+Komut> OK: logout tamamlandi. Dosyalar kaydedildi.

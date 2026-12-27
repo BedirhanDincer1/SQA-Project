@@ -1,0 +1,7 @@
+Komut> Oturum turu (standard/admin): OK: admin oturumu acildi.
+Komut> Hesap no: Hesap sahibi: OK: disable tamamlandi. Hesap 00001 bakiye 1500.00 TL
+Komut> Hesap no: Hesap sahibi: Tutar (TL): HATA [HESAP_PASIF]: Hesap pasif durumda.
+Komut> Hesap no: Hesap sahibi: OK: delete tamamlandi. Hesap 00001
+Komut> Hesap no: Hesap sahibi: Tutar (TL): HATA [NO_SILINMIS]: Bu oturumda silinen numara tekrar kullanilamaz.
+Komut> Hesap no: Hesap sahibi: HATA [HESAP_YOK]: Hesap bulunamadi.
+Komut> OK: logout tamamlandi. Dosyalar kaydedildi.

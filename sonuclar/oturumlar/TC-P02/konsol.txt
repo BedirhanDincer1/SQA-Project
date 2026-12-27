@@ -1,0 +1,3 @@
+Komut> Oturum turu (standard/admin): Hesap sahibi: OK: standard oturumu acildi.
+Komut> Hesap no: Kurum (EC/CQ/FI): Tutar (TL): HATA [GECERSIZ_KURUM]: Kurum kodu EC, CQ veya FI olmali.
+Komut> OK: logout tamamlandi. Dosyalar kaydedildi.

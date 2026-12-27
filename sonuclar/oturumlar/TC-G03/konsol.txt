@@ -1,0 +1,5 @@
+Komut> Oturum turu (standard/admin): Hesap sahibi: OK: standard oturumu acildi.
+Komut> Hesap no: Tutar (TL): HATA [GECERSIZ_TUTAR]: Tutar rakam ve en fazla iki ondalik hane icermeli.
+Komut> Hesap no: Tutar (TL): HATA [TUTAR_SIFIR]: Tutar sifirdan buyuk olmali.
+Komut> Hesap no: Tutar (TL): HATA [LIMIT_ASILDI]: Oturum limiti asiliyor.
+Komut> OK: logout tamamlandi. Dosyalar kaydedildi.

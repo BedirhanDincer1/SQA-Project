@@ -1,0 +1,10 @@
+login
+standard
+Ahmet
+deposit
+00001
+100.5
+withdrawal
+00001
+100.45
+logout

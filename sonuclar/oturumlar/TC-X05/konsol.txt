@@ -1,0 +1,3 @@
+Komut> Oturum turu (standard/admin): OK: admin oturumu acildi.
+Komut> Hesap no: Hesap sahibi: Kurum (EC/CQ/FI): 
+HATA [EKSIK_OTURUM]: Girdi logout oncesi bitti, degisiklikler kaydedilmedi.

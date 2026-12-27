@@ -1,0 +1,5 @@
+Komut> Oturum turu (standard/admin): Hesap sahibi: OK: standard oturumu acildi.
+Komut> Hesap no: Tutar (TL): HATA [BAKIYE_YETERSIZ]: Bakiye tutar ve ucret icin yetersiz.
+Komut> Hesap no: Hedef hesap no: Tutar (TL): OK: transfer tamamlandi. Hesap 00001 bakiye 99.95 TL
+Komut> Hesap no: Tutar (TL): OK: withdrawal tamamlandi. Hesap 00004 bakiye 0.40 TL
+Komut> OK: logout tamamlandi. Dosyalar kaydedildi.

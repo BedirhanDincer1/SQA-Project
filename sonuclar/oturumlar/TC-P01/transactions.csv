@@ -1,0 +1,4 @@
+command,account_id,target_id,owner,amount,company
+paybill,00001,,,2000.00,EC
+paybill,00001,,,2000.00,CQ
+paybill,00004,,,2000.00,FI

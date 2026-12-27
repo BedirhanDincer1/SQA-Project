@@ -1,0 +1,7 @@
+logout
+withdrawal
+create
+login
+standard
+Ahmet
+logout
