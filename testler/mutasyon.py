@@ -11,16 +11,16 @@ SONRADAN_EKLENEN = {"TC-" + i for i in (
     "X08 X09 T03 C04").split()}
 
 MUTANTLAR = [
-    ("M01", "-", "Deger", "dosya.c", "uzunluk > 9", "uzunluk > 8"),
-    ("M02", "-", "Karar", "dosya.c", "uzunluk < 4", "uzunluk <= 4"),
-    ("M03", "-", "Ifade", "dogrulama.c", "            kesir = kesir * 10;\n", "            ;\n"),
+    ("M01", "Bedirhan", "Deger", "dosya.c", "uzunluk > 9", "uzunluk > 8"),
+    ("M02", "Bedirhan", "Karar", "dosya.c", "uzunluk < 4", "uzunluk <= 4"),
+    ("M03", "Bedirhan", "Ifade", "dogrulama.c", "            kesir = kesir * 10;\n", "            ;\n"),
     ("M04", "Yusuf", "Deger", "ortak.h", "CEKIM_LIMITI 50000L", "CEKIM_LIMITI 50001L"),
     ("M05", "Yusuf", "Karar", "oturum.c", "toplam + tutar > limit", "toplam + tutar >= limit"),
     ("M06", "Yusuf", "Ifade", "hesap.c", "    h->durum = DURUM_PASIF;\n    h->islem_sayisi++;\n",
      "    h->durum = DURUM_PASIF;\n"),
-    ("M07", "-", "Deger", "ortak.h", "UCRET_NP 10L", "UCRET_NP 11L"),
-    ("M08", "-", "Karar", "islem.c", "hedef_bakiye > BAKIYE_UST_SINIR", "hedef_bakiye >= BAKIYE_UST_SINIR"),
-    ("M09", "-", "Ifade", "islem.c", "    kaynak->bakiye = kaynak_bakiye;\n", ""),
+    ("M07", "Kerem", "Deger", "ortak.h", "UCRET_NP 10L", "UCRET_NP 11L"),
+    ("M08", "Kerem", "Karar", "islem.c", "hedef_bakiye > BAKIYE_UST_SINIR", "hedef_bakiye >= BAKIYE_UST_SINIR"),
+    ("M09", "Kerem", "Ifade", "islem.c", "    kaynak->bakiye = kaynak_bakiye;\n", ""),
     ("M10", "-", "Karar", "dogrulama.c", "lira > LIRA_TAVANI", "lira >= LIRA_TAVANI"),
 ]
 
