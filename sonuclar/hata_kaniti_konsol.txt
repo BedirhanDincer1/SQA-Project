@@ -1,0 +1,29 @@
+H-01  Sayac 999999999 degerini gecince program kendi dosyasini okuyamiyordu
+  Duzeltme geri alininca kalan testler:
+    TC-H34  sayac doluysa disable red  beklenen=23  gercek=0
+    TC-I56  sayac 999999999 iken islem red  beklenen=23  gercek=0
+    TC-I57  hedef sayaci doluysa transfer red  beklenen=23  gercek=0
+    TC-C04  Sayac ust sinirda durur, kaydedilen dosya okunabilir kalir  beklenen=OK / OK / SAYAC_DOLU / OK  gercek=OK / OK / OK / OK (accounts.csv farkli: 00001,Ahmet,A,119.90,SP,1000000000)
+
+H-02  Bazi gecersiz UTF-8 dizileri isim olarak kabul ediliyordu
+  Duzeltme geri alininca kalan testler:
+    TC-D60  asiri uzun 3 bayt red  beklenen=7  gercek=0
+    TC-D62  vekil karakter red  beklenen=7  gercek=0
+    TC-D64  asiri uzun 4 bayt red  beklenen=7  gercek=0
+    TC-D66  Unicode ust siniri asilir  beklenen=7  gercek=0
+
+H-03  Kayit yarida kalirsa eski dosyalar geri gelmiyordu
+  Duzeltme geri alininca kalan testler:
+    TC-F51  eski gecmis geri gelir  beklenen=1  gercek=0
+    TC-F54  eski hesaplar geri gelir  beklenen=1  gercek=0
+    TC-F56  bayat yedek hesaplarin yerine gecmez  beklenen=1  gercek=0
+    TC-F57  gecmis geri gelir  beklenen=1  gercek=0
+    TC-F59  yedeksiz gecmis kaybolmaz  beklenen=1  gercek=0
+
+H-04  Yedek alinamadigi halde kayda devam ediliyordu
+  Duzeltme geri alininca kalan testler:
+    TC-F56  bayat yedek hesaplarin yerine gecmez  beklenen=1  gercek=0
+    TC-F59  yedeksiz gecmis kaybolmaz  beklenen=1  gercek=0
+
+Sonuc: her hata en az bir testle yakalaniyor
+

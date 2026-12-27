@@ -113,6 +113,16 @@ Birden fazla kural bozulursa listedeki ilk hata bildirilir.
 | `belgeler/kapsama_ve_cikti.md` | Statement, decision ve output coverage |
 | `belgeler/hata_kayitlari.md` | Bulunan hatalar, düzeltmeler ve regresyon |
 | `belgeler/ekip_kayitlari.md` | Pair programming, inceleme ve katkılar |
+| `belgeler/gorev_panosu.md` | Git ve testlerden derlenen Kanban durum panosu |
+| `belgeler/kod_inceleme_onerileri.md` | Gerçek ekip review kayıtlarını tamamlamak için kontrol noktaları |
+| `belgeler/git_gecmisi.txt` | Git geçmişi, commit açıklamaları ve değişen dosyalar |
+| `belgeler/kabul_testleri.md` | Kabul kriterleri ve tekrar kullanılan sistem testleri |
+| `belgeler/FINAL_REPORT.docx` | İngilizce final proje raporu |
+| `belgeler/teslim_kontrolu.md` | Teslim öncesi kontrol listesi |
+
+## Teslim kanıtları
+
+`sonuclar/` klasörü, temiz kopyada çalıştırılan otomasyon, RTM, coverage, mutation, regresyon, hata ve iz sonuçlarını; her sistem senaryosunun girdi, konsol ve gerçekleşen CSV dosyalarını içerir. Ekip kayıtlarında teyit edilmemiş alanlar açıkça belirtilmiştir.
 
 ## Bilinen sınırlamalar
 

@@ -1,0 +1,92 @@
+ae2c178 | 2026-12-27T16:04:36+03:00 | kodaz31 | M10 esdeger mutanti cikarildi, 9 mutant kaldi
+M	README.md
+M	testler/mutasyon.py
+
+b7eea32 | 2026-12-27T15:58:51+03:00 | kodaz31 | M10 mutantinin yazari eklendi
+M	testler/mutasyon.py
+
+7e2ed35 | 2026-12-27T15:41:17+03:00 | kodaz31 | M01-M03 ve M07-M09 mutantlarinin yazarlari eklendi
+M	testler/mutasyon.py
+
+05ca6e4 | 2026-12-27T15:32:47+03:00 | kodaz31 | M04, M05 ve M06 mutantlarinin yazari eklendi
+M	testler/mutasyon.py
+
+06c9c0f | 2026-12-27T15:24:32+03:00 | Kerem Karaca | transfer_yap analizi ve test plani
+A	belgeler/analiz_transfer_yap.md
+A	belgeler/cfg_transfer_yap.png
+A	belgeler/test_plani.md
+
+0cb4728 | 2026-12-27T15:24:32+03:00 | Kerem Karaca | Regresyon testi
+A	testler/regresyon.py
+
+9c65f39 | 2026-12-27T15:07:58+03:00 | kodaz31 | komut_izni_kontrol analizi, kapsama ve cikti belgesi
+A	belgeler/analiz_komut_izni.md
+A	belgeler/kapsama_ve_cikti.md
+
+96d764b | 2026-12-27T15:07:58+03:00 | kodaz31 | Mutasyon testi betigi
+A	testler/mutasyon.py
+
+c8a023b | 2026-12-27T15:04:16+03:00 | Kerem Karaca | TC-R02: Windows'ta girdiyi erken bitiren 0x1A bayti degistirildi
+M	testler/rastgele.py
+
+47d07a9 | 2026-12-27T14:59:04+03:00 | Bedirhan | tutar_coz analizi ve hata kayitlari
+A	belgeler/analiz_tutar_coz.md
+A	belgeler/cfg_tutar_coz.png
+A	belgeler/hata_kayitlari.md
+
+c2752f0 | 2026-12-27T14:59:03+03:00 | Bedirhan | Kapsama, blok izi ve hata kaniti araclari
+A	testler/degistir.py
+A	testler/hata_kaniti.py
+A	testler/iz.py
+A	testler/kapsama.py
+
+8a2bfe3 | 2026-12-27T14:22:18+03:00 | Kerem Karaca | Konsol arayuzu ve test calistirma betikleri
+A	src/main.c
+A	testler/calistir.py
+A	testler/cikti.py
+A	testler/rastgele.py
+
+42e7e2f | 2026-12-27T14:22:18+03:00 | Kerem Karaca | Para islemleri modulu ve testleri
+A	src/islem.c
+A	src/islem.h
+A	testler/test_islem.c
+
+fc47b06 | 2026-12-27T14:17:37+03:00 | kodaz31 | Sistem senaryolari ve kural tablosu
+A	testler/kurallar.py
+A	testler/senaryolar.py
+
+492b3dd | 2026-12-27T14:17:37+03:00 | kodaz31 | Hesap yonetimi modulu ve testleri
+A	src/hesap.c
+A	src/hesap.h
+A	testler/test_hesap.c
+
+670d800 | 2026-12-26T13:51:20+03:00 | Bedirhan | Bellek ve disk hatasi testleri
+A	testler/test_hata.c
+
+f7771e1 | 2026-12-26T13:51:20+03:00 | Bedirhan | CSV okuma, yazma ve yedekleme
+A	src/dosya.c
+A	src/dosya.h
+A	testler/test_dosya.c
+
+efb1217 | 2026-12-25T23:25:48+03:00 | Kerem Karaca | README
+A	README.md
+
+a910a05 | 2026-12-25T23:25:48+03:00 | Kerem Karaca | Ornek hesaplar ve ornek oturum
+A	ornek/accounts.csv
+A	ornek/beklenen_konsol.txt
+A	ornek/ornek_oturum.txt
+
+53f454a | 2026-12-25T23:06:26+03:00 | kodaz31 | Oturum, yetki ve limit modulu ile testleri
+A	src/oturum.c
+A	src/oturum.h
+A	testler/test_oturum.c
+
+0894b77 | 2026-12-25T18:57:53+03:00 | Bedirhan | Girdi dogrulama modulu ve testleri
+A	src/dogrulama.c
+A	src/dogrulama.h
+A	testler/test_araci.h
+A	testler/test_dogrulama.c
+
+00a9f64 | 2026-12-25T18:57:53+03:00 | Bedirhan | Ortak tanimlar ve veri yapilari
+A	.gitignore
+A	src/ortak.h

@@ -1,0 +1,3 @@
+Toplam: 252  Gecen: 252  Kalan: 0
+Kural kapsami: 96/96  Testi olmayan: yok
+Cikti kapsami: 53/54

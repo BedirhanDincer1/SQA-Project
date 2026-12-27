@@ -1,0 +1,157 @@
+1. Baslangic: limit 500.00, mevcut testler
+   Toplam: 252  Gecen: 252  Kalan: 0
+   Kural kapsami: 96/96  Testi olmayan: yok
+   Cikti kapsami: 53/54
+
+2. Gereksinim degisti: limit 600.00, eski testler
+   --- src/ortak.h
+   +++ src/ortak.h
+   @@ -11 +11 @@
+   -#define CEKIM_LIMITI 50000L
+   +#define CEKIM_LIMITI 60000L
+   KALDI  TC-O22   cekim toplami 500.01  beklenen=17  gercek=0
+   KALDI  TC-S01   Odevdeki 4.3 ornegi birebir calisir  beklenen=OK / OK / LIMIT_ASILDI / OK / OK / OK  gercek=OK / OK / OK / OK / OK / OK (accounts.csv farkli: 00001,Ahmet,A,849.79,SP,4)
+   KALDI  TC-W02   Toplam cekim limitinin ilk kurus ustu  beklenen=OK / OK / LIMIT_ASILDI / OK  gercek=OK / OK / OK / OK (accounts.csv farkli: 00001,Ahmet,A,999.89,SP,2)
+   KALDI  TC-W03   Cekim limiti tum hesaplarda ortak ve dahil  beklenen=OK / OK / OK / LIMIT_ASILDI / OK  gercek=OK / OK / OK / OK / OK (accounts.csv farkli: 00001,Ahmet,A,4799.89,SP,2)
+   KALDI  TC-R01   200 oturum 3781 komut bagimsiz Python modeliyle karsilastirilir (tohum 2026)  beklenen=kalan=[]  gercek=kalan=[52, 86, 147, 153, 183]
+   Toplam: 252  Gecen: 247  Kalan: 5
+   Kural kapsami: 96/96  Testi olmayan: yok
+   Cikti kapsami: 53/54
+
+3. Etkilenen testler guncellendi
+   --- testler/test_oturum.c
+   +++ testler/test_oturum.c
+   @@ -58 +58 @@
+   -    kontrol("TC-O20", "GR-04", "BVA", "cekim toplami 499.99", TAMAM,
+   +    kontrol("TC-O20", "GR-04", "BVA", "cekim toplami 599.99", TAMAM,
+   --- testler/test_oturum.c
+   +++ testler/test_oturum.c
+   @@ -59 +59 @@
+   -            limit_kontrol(&s.oturum, KOMUT_WITHDRAWAL, 0, 29999));
+   +            limit_kontrol(&s.oturum, KOMUT_WITHDRAWAL, 0, 39999));
+   --- testler/test_oturum.c
+   +++ testler/test_oturum.c
+   @@ -60 +60 @@
+   -    kontrol("TC-O21", "GR-04", "BVA", "cekim toplami 500.00", TAMAM,
+   +    kontrol("TC-O21", "GR-04", "BVA", "cekim toplami 600.00", TAMAM,
+   --- testler/test_oturum.c
+   +++ testler/test_oturum.c
+   @@ -61 +61 @@
+   -            limit_kontrol(&s.oturum, KOMUT_WITHDRAWAL, 0, 30000));
+   +            limit_kontrol(&s.oturum, KOMUT_WITHDRAWAL, 0, 40000));
+   --- testler/test_oturum.c
+   +++ testler/test_oturum.c
+   @@ -62 +62 @@
+   -    kontrol("TC-O22", "GR-04", "BVA", "cekim toplami 500.01", HATA_LIMIT,
+   +    kontrol("TC-O22", "GR-04", "BVA", "cekim toplami 600.01", HATA_LIMIT,
+   --- testler/test_oturum.c
+   +++ testler/test_oturum.c
+   @@ -63 +63 @@
+   -            limit_kontrol(&s.oturum, KOMUT_WITHDRAWAL, 0, 30001));
+   +            limit_kontrol(&s.oturum, KOMUT_WITHDRAWAL, 0, 40001));
+   --- testler/senaryolar.py
+   +++ testler/senaryolar.py
+   @@ -34 +34 @@
+   -        AHMET + ["withdrawal", "00001", "200.00", "withdrawal", "00001", "300.01",
+   +        AHMET + ["withdrawal", "00001", "200.00", "withdrawal", "00001", "400.01",
+   --- testler/senaryolar.py
+   +++ testler/senaryolar.py
+   @@ -41 +41 @@
+   -        AHMET + ["withdrawal", "00001", "200.00", "withdrawal", "00001", "300.01"] + CIK,
+   +        AHMET + ["withdrawal", "00001", "200.00", "withdrawal", "00001", "400.01"] + CIK,
+   --- testler/senaryolar.py
+   +++ testler/senaryolar.py
+   @@ -47 +47 @@
+   -        AHMET + ["withdrawal", "00001", "200", "withdrawal", "00004", "300",
+   +        AHMET + ["withdrawal", "00001", "200", "withdrawal", "00004", "400",
+   --- testler/senaryolar.py
+   +++ testler/senaryolar.py
+   @@ -51 +51 @@
+   -        "00004,Ahmet,A,4699.90,NP,1\n00005,Ahmet,D,100.00,SP,0\n",
+   +        "00004,Ahmet,A,4599.90,NP,1\n00005,Ahmet,D,100.00,SP,0\n",
+   --- testler/senaryolar.py
+   +++ testler/senaryolar.py
+   @@ -52 +52 @@
+   -        "withdrawal,00001,,,200.00,\nwithdrawal,00004,,,300.00,\n", baslangic=ZENGIN)
+   +        "withdrawal,00001,,,200.00,\nwithdrawal,00004,,,400.00,\n", baslangic=ZENGIN)
+   --- testler/rastgele.py
+   +++ testler/rastgele.py
+   @@ -7 +7 @@
+   -LIMITLER = {"withdrawal": 50000, "transfer": 100000, "paybill": 200000}
+   +LIMITLER = {"withdrawal": 60000, "transfer": 100000, "paybill": 200000}
+   Toplam: 252  Gecen: 252  Kalan: 0
+   Kural kapsami: 96/96  Testi olmayan: yok
+   Cikti kapsami: 53/54
+
+4. Limit yeniden 500.00, testler eski haline dondu
+   --- src/ortak.h
+   +++ src/ortak.h
+   @@ -11 +11 @@
+   -#define CEKIM_LIMITI 60000L
+   +#define CEKIM_LIMITI 50000L
+   --- testler/test_oturum.c
+   +++ testler/test_oturum.c
+   @@ -58 +58 @@
+   -    kontrol("TC-O20", "GR-04", "BVA", "cekim toplami 599.99", TAMAM,
+   +    kontrol("TC-O20", "GR-04", "BVA", "cekim toplami 499.99", TAMAM,
+   --- testler/test_oturum.c
+   +++ testler/test_oturum.c
+   @@ -59 +59 @@
+   -            limit_kontrol(&s.oturum, KOMUT_WITHDRAWAL, 0, 39999));
+   +            limit_kontrol(&s.oturum, KOMUT_WITHDRAWAL, 0, 29999));
+   --- testler/test_oturum.c
+   +++ testler/test_oturum.c
+   @@ -60 +60 @@
+   -    kontrol("TC-O21", "GR-04", "BVA", "cekim toplami 600.00", TAMAM,
+   +    kontrol("TC-O21", "GR-04", "BVA", "cekim toplami 500.00", TAMAM,
+   --- testler/test_oturum.c
+   +++ testler/test_oturum.c
+   @@ -61 +61 @@
+   -            limit_kontrol(&s.oturum, KOMUT_WITHDRAWAL, 0, 40000));
+   +            limit_kontrol(&s.oturum, KOMUT_WITHDRAWAL, 0, 30000));
+   --- testler/test_oturum.c
+   +++ testler/test_oturum.c
+   @@ -62 +62 @@
+   -    kontrol("TC-O22", "GR-04", "BVA", "cekim toplami 600.01", HATA_LIMIT,
+   +    kontrol("TC-O22", "GR-04", "BVA", "cekim toplami 500.01", HATA_LIMIT,
+   --- testler/test_oturum.c
+   +++ testler/test_oturum.c
+   @@ -63 +63 @@
+   -            limit_kontrol(&s.oturum, KOMUT_WITHDRAWAL, 0, 40001));
+   +            limit_kontrol(&s.oturum, KOMUT_WITHDRAWAL, 0, 30001));
+   --- testler/senaryolar.py
+   +++ testler/senaryolar.py
+   @@ -34 +34 @@
+   -        AHMET + ["withdrawal", "00001", "200.00", "withdrawal", "00001", "400.01",
+   +        AHMET + ["withdrawal", "00001", "200.00", "withdrawal", "00001", "300.01",
+   --- testler/senaryolar.py
+   +++ testler/senaryolar.py
+   @@ -41 +41 @@
+   -        AHMET + ["withdrawal", "00001", "200.00", "withdrawal", "00001", "400.01"] + CIK,
+   +        AHMET + ["withdrawal", "00001", "200.00", "withdrawal", "00001", "300.01"] + CIK,
+   --- testler/senaryolar.py
+   +++ testler/senaryolar.py
+   @@ -47 +47 @@
+   -        AHMET + ["withdrawal", "00001", "200", "withdrawal", "00004", "400",
+   +        AHMET + ["withdrawal", "00001", "200", "withdrawal", "00004", "300",
+   --- testler/senaryolar.py
+   +++ testler/senaryolar.py
+   @@ -51 +51 @@
+   -        "00004,Ahmet,A,4599.90,NP,1\n00005,Ahmet,D,100.00,SP,0\n",
+   +        "00004,Ahmet,A,4699.90,NP,1\n00005,Ahmet,D,100.00,SP,0\n",
+   --- testler/senaryolar.py
+   +++ testler/senaryolar.py
+   @@ -52 +52 @@
+   -        "withdrawal,00001,,,200.00,\nwithdrawal,00004,,,400.00,\n", baslangic=ZENGIN)
+   +        "withdrawal,00001,,,200.00,\nwithdrawal,00004,,,300.00,\n", baslangic=ZENGIN)
+   --- testler/rastgele.py
+   +++ testler/rastgele.py
+   @@ -7 +7 @@
+   -LIMITLER = {"withdrawal": 60000, "transfer": 100000, "paybill": 200000}
+   +LIMITLER = {"withdrawal": 50000, "transfer": 100000, "paybill": 200000}
+   Toplam: 252  Gecen: 252  Kalan: 0
+   Kural kapsami: 96/96  Testi olmayan: yok
+   Cikti kapsami: 53/54
+
+Sonuc: beklenen gibi, sadece limite bagli testler etkilendi
+

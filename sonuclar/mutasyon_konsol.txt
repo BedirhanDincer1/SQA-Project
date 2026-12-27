@@ -1,0 +1,54 @@
+Orijinal program: 252 testin tamami gecti
+
+M01  Bedirhan Deger  dosya.c      'uzunluk > 9' -> 'uzunluk > 8'
+     ilk paket: YASADI   son paket: OLDU
+     TC-F24: beklenen=1  gercek=0
+     TC-C04: beklenen=OK / OK / SAYAC_DOLU / OK  gercek=DOSYA_OKUNAMADI (accounts.csv farkli: 00001,Ahmet,A,100.00,SP,999999998)
+
+M02  Bedirhan Karar  dosya.c      'uzunluk < 4' -> 'uzunluk <= 4'
+     ilk paket: OLDU   son paket: OLDU
+     TC-F24: beklenen=1  gercek=0
+     TC-F22: beklenen=1  gercek=0
+     TC-F40: beklenen=1  gercek=0
+
+M03  Bedirhan Ifade  dogrulama.c  'kesir = kesir * 10;' -> ';'
+     ilk paket: OLDU   son paket: OLDU
+     TC-D31: beklenen=20050  gercek=20005
+     TC-Y01: beklenen=OK / OK / OK / OK  gercek=OK / OK / OK / OK (accounts.csv farkli: 00001,Ahmet,A,99.50,SP,2)
+
+M04  Yusuf  Deger  ortak.h      'CEKIM_LIMITI 50000L' -> 'CEKIM_LIMITI 50001L'
+     ilk paket: OLDU   son paket: OLDU
+     TC-O22: beklenen=17  gercek=0
+     TC-S01: beklenen=OK / OK / LIMIT_ASILDI / OK / OK / OK  gercek=OK / OK / OK / OK / OK / OK (accounts.csv farkli: 00001,Ahmet,A,849.79,SP,4)
+     TC-W02: beklenen=OK / OK / LIMIT_ASILDI / OK  gercek=OK / OK / OK / OK (accounts.csv farkli: 00001,Ahmet,A,999.89,SP,2)
+
+M05  Yusuf  Karar  oturum.c     'toplam + tutar > limit' -> 'toplam + tutar >= limit'
+     ilk paket: OLDU   son paket: OLDU
+     TC-O21: beklenen=0  gercek=17
+     TC-O23: beklenen=0  gercek=17
+     TC-O26: beklenen=0  gercek=17
+
+M06  Yusuf  Ifade  hesap.c      'h->durum = DURUM_PASIF;\n    h->islem_sayisi++;' -> 'h->durum = DURUM_PASIF;'
+     ilk paket: OLDU   son paket: OLDU
+     TC-H22: beklenen=1  gercek=0
+     TC-R01: beklenen=kalan=[]  gercek=kalan=[4, 6, 7, 10, 11, 17, 18, 29, 30, 31, 39, 41, 43, 49, 50, 55, 64, 65, 67, 73, 80, 93, 102, 115, 121, 123, 126, 131, 134, 136, 152, 154, 157, 158, 162, 165, 169, 182, 185, 198]
+
+M07  Kerem  Deger  ortak.h      'UCRET_NP 10L' -> 'UCRET_NP 11L'
+     ilk paket: OLDU   son paket: OLDU
+     TC-W03: beklenen=OK / OK / OK / LIMIT_ASILDI / OK  gercek=OK / OK / OK / LIMIT_ASILDI / OK (accounts.csv farkli: 00004,Ahmet,A,4699.89,NP,1)
+     TC-T03: beklenen=OK / BAKIYE_YETERSIZ / OK / OK / OK  gercek=OK / BAKIYE_YETERSIZ / OK / OK / OK (accounts.csv farkli: 00004,Ahmet,A,0.39,NP,2)
+     TC-P01: beklenen=OK / OK / LIMIT_ASILDI / OK / OK / OK  gercek=OK / OK / LIMIT_ASILDI / OK / OK / OK (accounts.csv farkli: 00004,Ahmet,A,2999.89,NP,1)
+
+M08  Kerem  Karar  islem.c      'hedef_bakiye > BAKIYE_UST_SINIR' -> 'hedef_bakiye >= BAKIYE_UST_SINIR'
+     ilk paket: OLDU   son paket: OLDU
+     TC-I18: beklenen=0  gercek=19
+
+M09  Kerem  Ifade  islem.c      'kaynak->bakiye = kaynak_bakiye;' -> ''
+     ilk paket: OLDU   son paket: OLDU
+     TC-I11: beklenen=139995  gercek=150000
+     TC-S01: beklenen=OK / OK / LIMIT_ASILDI / OK / OK / OK  gercek=OK / OK / LIMIT_ASILDI / OK / OK / OK (accounts.csv farkli: 00001,Ahmet,A,1249.90,SP,3)
+     TC-T01: beklenen=OK / OK / LIMIT_ASILDI / OK / OK  gercek=OK / OK / LIMIT_ASILDI / OK / OK (accounts.csv farkli: 00001,Ahmet,A,5000.00,SP,2)
+
+Ilk skor: 8 / (9 - 0) = %88.9
+Son skor: 9 / (9 - 0) = %100.0
+
