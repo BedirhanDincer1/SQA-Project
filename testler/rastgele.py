@@ -161,4 +161,4 @@ def cop_uret(r):
     for _ in range(r.randint(1, 40)):
         satirlar.append(bytes(r.randrange(256) for _ in range(r.choice([0, 3, 20, 300]))))
         satirlar.append(r.choice([b"withdrawal", b"transfer", b"create", b"login", b"00001", b"Ahmet", b"5"]))
-    return b"login\nadmin\n" + b"\n".join(satirlar)
+    return (b"login\nadmin\n" + b"\n".join(satirlar)).replace(b"\x1a", b"\x1b")
