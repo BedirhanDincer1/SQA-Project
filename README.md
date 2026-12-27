@@ -37,7 +37,7 @@ Program `accounts.csv` dosyasını çalıştığı klasörden okur, `logout` sı
 | `python testler/calistir.py` | Derler, bütün testleri çalıştırır, konsol ve CSV çıktılarını karşılaştırır |
 | `python testler/calistir.py -a` | Aynısı, her testi ekrana yazar |
 | `python testler/kapsama.py` | Satır ve dal kapsamasını ölçer |
-| `python testler/mutasyon.py` | 10 mutantı çalıştırır, ilk ve son skoru hesaplar |
+| `python testler/mutasyon.py` | 9 mutantı çalıştırır, ilk ve son skoru hesaplar |
 | `python testler/iz.py` | Seçilen fonksiyonlarda her testin geçtiği blokları ve koşul değerlerini yazar |
 | `python testler/hata_kaniti.py` | Düzeltilen hataları geçici kopyada geri getirir, testlerin yakaladığını gösterir |
 | `python testler/regresyon.py` | Çekim limitini kopyada 600 TL yapar, regresyon adımlarını çalıştırır |

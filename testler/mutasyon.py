@@ -21,12 +21,9 @@ MUTANTLAR = [
     ("M07", "Kerem", "Deger", "ortak.h", "UCRET_NP 10L", "UCRET_NP 11L"),
     ("M08", "Kerem", "Karar", "islem.c", "hedef_bakiye > BAKIYE_UST_SINIR", "hedef_bakiye >= BAKIYE_UST_SINIR"),
     ("M09", "Kerem", "Ifade", "islem.c", "    kaynak->bakiye = kaynak_bakiye;\n", ""),
-    ("M10", "Bedirhan", "Karar", "dogrulama.c", "lira > LIRA_TAVANI", "lira >= LIRA_TAVANI"),
 ]
 
-ESDEGER = {
-    "M10": "lira tavana esitken govde yine lira = LIRA_TAVANI atar; deger degismez, bu yuzden davranis aynidir.",
-}
+ESDEGER = {}
 
 
 def skor(olduren_testler):
